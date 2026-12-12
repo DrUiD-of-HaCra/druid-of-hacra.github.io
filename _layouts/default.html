@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }} — HaCra">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/images/stage3-mission.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="HaCra devlog" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="HaCra home">Ha<span>Cra</span><span class="brand-period">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/opensynd/' | relative_url }}"{% if page.url == '/opensynd/' %} aria-current="page"{% endif %}>OpenSynd</a>
+      <a href="{{ '/devlog/' | relative_url }}"{% if page.url contains '/devlog/' %} aria-current="page"{% endif %}>Devlog</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a class="nav-source" href="{{ site.game_repository }}">GitHub</a>
+    </nav>
+  </header>
+  <main id="content">{{ content }}</main>
+  <footer class="site-footer shell">
+    <div class="footer-top">
+      <div><a class="wordmark" href="{{ '/' | relative_url }}">Ha<span>Cra</span><span class="brand-period">.</span></a><p>Old favourites. New possibilities.</p></div>
+      <div class="footer-links"><a href="{{ '/about/' | relative_url }}">DrUiD / HaCra</a><a href="{{ site.game_repository }}">Source & issues</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></div>
+    </div>
+    <div class="footer-fine"><span>© {{ site.time | date: '%Y' }} DrUiD / HaCra</span><span>OpenSynd builds on FreeSynd. Syndicate and its original assets belong to their respective rights holders.</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+---
+layout: default
+title: Independent game development
+---
+<section class="hero shell">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="small-square" aria-hidden="true"></span> Independent game development</p>
+    <h1>Old worlds.<br><span>New light.</span></h1>
+    <p class="hero-intro">Revisiting the games that stayed with me. <br>Bringing long-held ideas to life, one step at a time.</p>
+    <div class="hero-actions"><a class="button" href="{{ '/opensynd/' | relative_url }}">Discover OpenSynd</a><a class="text-link" href="{{ '/devlog/' | relative_url }}">Read the devlog</a></div>
+    <div class="hero-signature"><span class="signature-line" aria-hidden="true"></span> Developed by <strong>DrUiD / HaCra</strong></div>
+  </div>
+  <figure class="hero-image">
+    <div class="image-label"><span>OPENSYND</span><span>IN DEVELOPMENT</span></div>
+    <a href="{{ '/opensynd/' | relative_url }}" aria-label="Explore OpenSynd"><img src="{{ '/assets/images/stage3-mission.png' | relative_url }}" alt="OpenSynd gameplay: a squad beside a waterfront road in the original isometric Syndicate world." width="1280" height="800" fetchpriority="high"></a>
+    <figcaption><span>Original world. A new chapter.</span><span>Stage 3 preview · Windows x64</span></figcaption>
+  </figure>
+</section>
+<div class="project-strip"><div class="shell"><span>BUILT ON FREESYND 0.9</span><span>OPEN SOURCE</span><span>YOUR ORIGINAL GAME DATA</span><span>2D FIRST</span></div></div>
+<section class="project-section shell" aria-labelledby="project-title">
+  <div class="section-label"><p class="eyebrow">On the workbench</p><span class="label-rule"></span></div>
+  <div class="project-grid">
+    <div><h2 id="project-title">OpenSynd<span class="accent">.</span></h2><p class="project-tagline">A new chapter for Syndicate.</p></div>
+    <div class="project-description"><p>A continuation of FreeSynd for Bullfrog’s classic tactical game. The aim is to preserve its character while exploring more comfortable controls, richer lighting and a more immersive world.</p><p>The public journey starts with a working foundation. Campaign improvements and display settings are being tested next.</p><a class="text-link underlined" href="{{ '/opensynd/' | relative_url }}">Explore the project</a></div>
+  </div>
+  <div class="project-facts"><div><span>Available now</span><strong>Stage 2 source code</strong></div><div><span>Currently in review</span><strong>Stage 3 · V0.9.1</strong></div><div><span>Game data</span><strong>Syndicate · GOG supported</strong></div></div>
+</section>
+<section class="devlog-section shell" aria-labelledby="devlog-title">
+  <div class="section-heading"><div><p class="eyebrow">Notes from development</p><h2 id="devlog-title">The devlog</h2></div><a class="text-link underlined" href="{{ '/devlog/' | relative_url }}">All entries</a></div>
+  <div class="post-grid">{% for post in site.posts limit:3 %}
+    <article class="post-card"><a class="post-image" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" width="1280" height="800" loading="lazy"></a><div class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time><span>{{ post.category_label }}</span></div><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description }}</p></article>
+  {% endfor %}</div>
+</section>
+<section class="origin-note shell"><p class="eyebrow">Why this exists</p><blockquote>“I dreamed of playing the original Syndicate with the kind of dynamic lighting I had read about in Syndicate Wars.”</blockquote><div><span>DrUiD / HaCra</span><a class="text-link underlined" href="{{ '/about/' | relative_url }}">The story behind the project</a></div></section>
