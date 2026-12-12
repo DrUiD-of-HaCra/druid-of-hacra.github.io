@@ -3,6 +3,10 @@
 The public website of **DrUiD / HaCra**, built with Jekyll and hosted on
 GitHub Pages at <https://druid-of-hacra.github.io>.
 
+- HaCra is the home for the author's projects and their development notes.
+- OpenSynd is the first project presented on the site.
+- Add other projects with their own pages and clearly identified devlog entries.
+
 ## Content
 
 - `index.html`: home page.

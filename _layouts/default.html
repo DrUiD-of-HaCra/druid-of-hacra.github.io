@@ -24,14 +24,14 @@
       <a href="{{ '/opensynd/' | relative_url }}"{% if page.url == '/opensynd/' %} aria-current="page"{% endif %}>OpenSynd</a>
       <a href="{{ '/devlog/' | relative_url }}"{% if page.url contains '/devlog/' %} aria-current="page"{% endif %}>Devlog</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-      <a class="nav-source" href="{{ site.game_repository }}">GitHub</a>
+      <a class="nav-source" href="{{ site.github_profile }}">GitHub</a>
     </nav>
   </header>
   <main id="content">{{ content }}</main>
   <footer class="site-footer shell">
     <div class="footer-top">
-      <div><a class="wordmark" href="{{ '/' | relative_url }}">Ha<span>Cra</span><span class="brand-period">.</span></a><p>Old favourites. New possibilities.</p></div>
-      <div class="footer-links"><a href="{{ '/about/' | relative_url }}">DrUiD / HaCra</a><a href="{{ site.game_repository }}">Source & issues</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></div>
+      <div><a class="wordmark" href="{{ '/' | relative_url }}">Ha<span>Cra</span><span class="brand-period">.</span></a><p>Projects and the work behind them.</p></div>
+      <div class="footer-links"><a href="{{ '/about/' | relative_url }}">DrUiD / HaCra</a><a href="{{ site.github_profile }}">GitHub projects</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></div>
     </div>
     <div class="footer-fine"><span>© {{ site.time | date: '%Y' }} DrUiD / HaCra</span><span>OpenSynd builds on FreeSynd. Syndicate and its original assets belong to their respective rights holders.</span></div>
   </footer>

@@ -1,16 +1,18 @@
 ---
 layout: post
-title: The idea that stayed with me
+title: Behind HaCra
 permalink: /about/
-description: "The story behind HaCra and OpenSynd, in my own words."
+description: "A home for my projects, starting with OpenSynd, and the ideas behind them."
 category_label: About the author
 date: 2026-12-12 10:00:00 +0100
 ---
 ## DrUiD / HaCra
 
-I'm the creator and lead developer of OpenSynd, a continuation of FreeSynd for the classic Syndicate. HaCra is the name behind my projects and this development journal.
+HaCra is the name behind my projects and this development journal. This site brings them together, with space for the ideas, progress and details behind each one.
 
-## Where it began
+**OpenSynd is the first project presented here.** I'm its creator and lead developer, continuing the work of FreeSynd for the classic Syndicate. My other projects will follow in their own sections and development notes.
+
+## Why OpenSynd
 
 I still remember reading a preview of Syndicate Wars in the Polish gaming magazine Secret Service. The promise of dynamic lighting made me dream of one day playing the original Syndicate with that same kind of lighting.
 

@@ -1,5 +1,5 @@
 title: HaCra
-description: "Independent game development by DrUiD / HaCra. Home of OpenSynd, a continuation of FreeSynd for the classic Syndicate."
+description: "Projects and development notes by DrUiD / HaCra. OpenSynd is the first project presented here, with more projects to follow."
 url: "https://druid-of-hacra.github.io"
 baseurl: ""
 lang: en
@@ -7,6 +7,7 @@ timezone: Europe/Warsaw
 author: "DrUiD / HaCra"
 repository: DrUiD-of-HaCra/druid-of-hacra.github.io
 game_repository: "https://github.com/DrUiD-of-HaCra/OpenSynd"
+github_profile: "https://github.com/DrUiD-of-HaCra"
 permalink: /devlog/:title/
 markdown: kramdown
 kramdown:
