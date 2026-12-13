@@ -1,36 +1,21 @@
 ---
-layout: post
-title: Behind HaCra
+layout: default
+title: About DrUiD / HaCra
 permalink: /about/
-description: "A home for my projects, starting with OpenSynd, and the ideas behind them."
-category_label: About the author
-date: 2026-12-12 10:00:00 +0100
+description: "Thirty years making games, twenty in professional game development. Selected credits, specialities and personal interests of DrUiD / HaCra."
 ---
-## DrUiD / HaCra
+<div class="folio shell biography">
+<header><p class="folio-label">About me</p><h1>DrUiD <i>/</i> HaCra</h1>
+<p class="folio-lead">I’ve been making games for thirty years. For twenty of those years, game development has been my profession.</p></header>
 
-HaCra is the name behind my projects and this development journal. This site brings them together, with space for the ideas, progress and details behind each one.
+<section class="bio-section"><h2>Selected credits</h2><div><p>I’ve contributed to both AAA productions and premium indie games. Here are some of the titles I’ve worked on.</p>
+<ul class="credit-list"><li>Two Worlds <small>(series)</small></li><li>The Witcher 3</li><li>Cyberpunk 2077</li><li>Blair Witch</li><li>The Invincible</li><li>Into The Fire</li></ul></div></section>
 
-**OpenSynd is the first project presented here.** I'm its creator and lead developer, continuing the work of FreeSynd for the classic Syndicate. My other projects will follow in their own sections and development notes.
+<section class="bio-section"><h2>My specialities</h2><p>My work spans software architecture, animation and physics, as well as gameplay programming, game design and full-stack development.</p></section>
 
-## Why OpenSynd
+<section class="bio-section"><h2>Other interests</h2><p>Physics is also a personal interest of mine. Away from game development, my interests include philosophy, psychology and performance art.</p></section>
 
-I still remember reading a preview of Syndicate Wars in the Polish gaming magazine Secret Service. The promise of dynamic lighting made me dream of one day playing the original Syndicate with that same kind of lighting.
-
-That idea stayed with me. Around twenty years ago, I was already exploring grid-based lighting and writing my own algorithms, looking for ways to bring that vision to life.
-
-With OpenSynd, the time has finally come to put those ideas and algorithms into practice, and to breathe new life into what I consider one of the greatest games of all time.
-
-## How I'm building it
-
-- Start with the existing 2D game and build on the work of FreeSynd.
-- Publish development in manageable stages, with clear descriptions of what changed.
-- Keep compatibility fixes distinct from new gameplay, controls and presentation ideas.
-- Document progress with real screenshots and explanations of the work behind them.
-
-## AI assistance, human direction
-
-I develop OpenSynd with AI assistance for programming, analysis and other development tasks. AI is a supporting tool. I retain full control and decision-making authority over the project, including what is implemented and accepted. Responsibility for its direction and published changes remains with me.
-
-The authorship of the FreeSynd team and its contributors remains credited. OpenSynd is a continuation of their work, with my own direction and additions.
-
-[Explore OpenSynd]({{ '/opensynd/' | relative_url }}) or [follow the devlog]({{ '/devlog/' | relative_url }}).
+<section class="bio-section"><h2>My own projects</h2><div><p>HaCra is where I keep my personal projects and write about the work behind them. The first one here is OpenSynd. Its roots go back to reading <i>Secret Service</i> and experimenting with my own grid lighting algorithms around twenty years ago.</p>
+<p>I develop OpenSynd with AI assistance and make all creative and technical decisions myself. It continues the work of the FreeSynd team.</p>
+<a class="folio-link" href="{{ '/devlog/a-long-held-idea/' | relative_url }}">Why I started OpenSynd</a></div></section>
+</div>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="245" viewBox="0 0 450 245"><title>Pendulum timing study</title><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#cbc8ba" stroke-width=".6"/></pattern></defs><rect width="450" height="245" fill="#ece9df"/><rect width="450" height="245" fill="url(#grid)"/><g transform="translate(225 20)"><path d="M-25 0h50 M0 3v203" fill="none" stroke="#8e8a7f" stroke-dasharray="3 4"/><g transform="rotate(55.00)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(52.31)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(44.50)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(32.33)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(17.00)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(0.00)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(-17.00)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(-32.33)" stroke="#a13924" opacity="1"><path d="M0 0v180" stroke-width="2.4"/><circle cy="180" r="7" fill="#a13924"/></g>
+<g transform="rotate(-44.50)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(-52.31)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g>
+<g transform="rotate(-55.00)" stroke="#355263" opacity="0.54"><path d="M0 0v180" stroke-width="1"/><circle cy="180" r="7" fill="#ece9df"/></g><circle r="4" fill="#202c32"/></g></svg>
