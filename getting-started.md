@@ -2,17 +2,17 @@
 layout: post
 title: Getting started with OpenSynd
 permalink: /getting-started/
-description: "Download OpenSynd 0.9.1 for Windows, point it at your Syndicate data, and start playing."
+description: "Download OpenSynd 0.9.2 for Windows, point it at your Syndicate data, and start playing."
 category_label: Setup guide
 date: 2026-12-13 10:00:00 +0100
 ---
-## Download OpenSynd 0.9.1
+## Download OpenSynd 0.9.2
 
-**Stage 3 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
+**Stage 4 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
 
-- [Download OpenSynd 0.9.1 for Windows]({{ site.game_download }}).
+- [Download OpenSynd 0.9.2 for Windows]({{ site.game_download }}).
 - [Release notes and SHA256 checksums]({{ site.game_release }}).
-- [Browse the source code]({{ site.game_repository }}/tree/v0.9.1).
+- [Browse the source code]({{ site.game_repository }}/tree/v0.9.2).
 
 ## What you need
 
@@ -22,7 +22,7 @@ date: 2026-12-13 10:00:00 +0100
 
 ## Install and launch
 
-1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.1`.
+1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.2`.
 2. Open `freesynd.ini` in that folder with a text editor.
 3. Set `data_dir` to the full path of your own game's `SYNDICAT\DATA` directory, without quotation marks. For example:
 
@@ -47,7 +47,7 @@ The ZIP includes the executable, runtime libraries and engine assets. Original S
 
 Building is optional. It requires Visual Studio with Desktop development with C++, a Windows SDK, the CMake tools for Windows component, Python 3 on PATH, and an internet connection for the first dependency download.
 
-Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.1), open PowerShell in its directory, then run:
+Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.2), open PowerShell in its directory, then run:
 
 ```powershell
 .\build.ps1
@@ -63,10 +63,9 @@ Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.1),
 ## What has been checked
 
 - The Windows x64 Release build passed all six included automated tests.
-- The unpacked ZIP was launched through its supplied launcher with GOG base-game data.
-- Main menu, New Game, mission entry, a saved checkpoint and Continue after relaunch were checked.
-- INTEGER / SCALE TO FIT and live APPLY were checked in the same game process.
-- Startup and audio with GOG data were established in stage 2; audio regression tests also pass in this release.
+- The packaged executable was checked with GOG data in GAME01 and GAME02. Home restored the original camera view after zooming in and out on both maps.
+- In Far East, the squad was box-selected while paused and moved together after play resumed. [See the recordings and control reference]({{ '/devlog/camera-and-squad-controls/' | relative_url }}).
+- Campaign checkpoints, Continue and live display changes were exercised for the preceding 0.9.1 release. Their regression suites also passed for 0.9.2.
 
 Full-campaign verification and American Revolt remain open. Linux and macOS have not been tested for this snapshot.
 
@@ -74,7 +73,7 @@ Full-campaign verification and American Revolt remain open. Linux and macOS have
 
 Use the [OpenSynd issue tracker]({{ site.game_repository }}/issues). Include:
 
-- The version or commit: **0.9.1** for this release.
+- The version or commit: **0.9.2** for this release.
 - Your Windows version and game-data edition.
 - What you did, what you expected and what happened.
 - A screenshot or relevant error message, if available.

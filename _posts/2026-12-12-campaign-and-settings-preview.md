@@ -10,9 +10,9 @@ image_caption: "OpenSynd V0.9.1 · Stage 3. Captured during development of this 
 ---
 **Update — 13 December 2026:** OpenSynd 0.9.1 is now available as a Windows x64 ZIP, alongside its source code. This post originally previewed the local build; it now describes the published stage 3 release.
 
-- [Download OpenSynd 0.9.1 for Windows]({{ site.game_download }}).
+- [Download OpenSynd 0.9.1 for Windows](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/download/v0.9.1/OpenSynd-0.9.1-Windows-x64.zip).
 - [Follow the setup guide]({{ '/getting-started/' | relative_url }}).
-- [Release notes, checksums and source]({{ site.game_release }}).
+- [Release notes, checksums and source](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.1).
 
 This stage is about getting into a campaign, returning to it, and fitting the game comfortably on a modern display. These are practical changes to the flow around the original game.
 

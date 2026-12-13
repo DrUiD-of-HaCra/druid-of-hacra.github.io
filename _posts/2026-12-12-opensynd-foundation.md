@@ -32,6 +32,6 @@ The inherited checksum check can reject GOG files, so the current launch instruc
 - The unchanged FreeSynd baseline is preserved under `upstream/freesynd-0.9`.
 - The original stage 2 snapshot is preserved under `stages/02-opensynd`.
 
-**Update — 13 December 2026:** [OpenSynd 0.9.1 is now available for Windows]({{ site.game_release }}). Stage 2 was a source-only milestone; stage 3 adds campaign flow and settings. The project remains early development: a complete campaign run and American Revolt have not been fully verified.
+**Update — 13 December 2026:** [OpenSynd 0.9.1 is now available for Windows](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.1). Stage 2 was a source-only milestone; stage 3 adds campaign flow and settings. The project remains early development: a complete campaign run and American Revolt have not been fully verified.
 
 [Stage 3]({{ '/devlog/campaign-and-settings-preview/' | relative_url }}) focuses on campaign flow and settings. Later work will explore the lighting and presentation ideas that motivated the project in the first place.
