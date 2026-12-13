@@ -5,7 +5,7 @@ category_label: Stage 2 · Published
 description: "The FreeSynd baseline, the OpenSynd name, a Windows build, and startup and audio with GOG data."
 image: /assets/images/stage3-world-map.png
 image_alt: "The Syndicate campaign map running in OpenSynd."
-image_caption: "The familiar campaign world, shown in a later local stage 3 build. The stage 2 changes are described below."
+image_caption: "The familiar campaign world, shown in the later stage 3 / V0.9.1 build. The stage 2 changes are described below."
 ---
 OpenSynd starts from **FreeSynd 0.9**. The first source import preserves that baseline, and the next introduces the OpenSynd identity and the foundation needed to build and run it on Windows.
 
@@ -25,13 +25,13 @@ The engine needs the original game data. For GOG Syndicate Plus, use the base ga
 
 The inherited checksum check can reject GOG files, so the current launch instructions include `-SkipDataCheck`. This bypasses that check; it does not replace the required game data or certify every mission.
 
-## Available as source
+## The stage 2 source milestone
 
 - [Browse OpenSynd on GitHub](https://github.com/DrUiD-of-HaCra/OpenSynd).
 - [Read the build and launch guide]({{ '/getting-started/' | relative_url }}).
 - The unchanged FreeSynd baseline is preserved under `upstream/freesynd-0.9`.
 - The original stage 2 snapshot is preserved under `stages/02-opensynd`.
 
-There is no ready-to-play Windows package yet. The public snapshot is early development: startup and audio have been checked, while a complete campaign run and American Revolt have not been fully verified.
+**Update — 13 December 2026:** [OpenSynd 0.9.1 is now available for Windows]({{ site.game_release }}). Stage 2 was a source-only milestone; stage 3 adds campaign flow and settings. The project remains early development: a complete campaign run and American Revolt have not been fully verified.
 
-The following stage focuses on campaign flow and settings. Later work will explore the lighting and presentation ideas that motivated the project in the first place.
+[Stage 3]({{ '/devlog/campaign-and-settings-preview/' | relative_url }}) focuses on campaign flow and settings. Later work will explore the lighting and presentation ideas that motivated the project in the first place.

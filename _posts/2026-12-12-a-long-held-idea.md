@@ -5,7 +5,7 @@ category_label: The beginning
 description: "A magazine preview, a fascination with light, and the reason I started OpenSynd."
 image: /assets/images/stage3-mission.png
 image_alt: "The original isometric Syndicate world, running in the OpenSynd stage 3 review build."
-image_caption: "The starting point: the familiar 2D world in a local stage 3 build. The planned richer lighting is not shown here."
+image_caption: "The starting point: the familiar 2D world in a stage 3 / V0.9.1 build. The planned richer lighting is not shown here."
 ---
 I still remember reading a preview of Syndicate Wars in the Polish gaming magazine Secret Service. The promise of dynamic lighting made me dream of one day playing the original Syndicate with that same kind of lighting.
 

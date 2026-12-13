@@ -53,12 +53,13 @@ updates the live site. `_site/` and local dependencies are not committed.
 
 ## Screenshot provenance
 
-- Images named `stage3-*` show the OpenSynd V0.9.1 local review build.
+- Images named `stage3-*` were captured during OpenSynd V0.9.1 development.
 - Source commit: `178c90177a953e28e67adbfa81750b2f0b900954137a8a5ac8ca17ea8a1d6217`.
 - Captured on 2026-12-12 at 1280×800, integer 2× scaling, SDL software renderer.
 - Original base-game data came from a locally owned GOG Syndicate Plus installation.
 - Screenshots are unedited client captures. Source game data is not included.
-- These images illustrate a preview, not a released Windows package.
+- The game code shown is included in the published 0.9.1 release. Subsequent changes were README, licensing and Windows packaging only.
+- Release: https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.1
 
 Syndicate and its original assets belong to their respective rights holders.
 OpenSynd is an independent fan project based on FreeSynd.
