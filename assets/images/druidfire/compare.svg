@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace">
+    <path d="M578 336h124m-30-30 30 30-30 30m30 40H578m30-30-30 30 30 30" fill="none" stroke="#f4efdf" stroke-width="5"/>
+    <text x="640" y="698" fill="#f4efdf" text-anchor="middle" font-size="40">Rotozoomer</text>
+    <rect x="106" y="120" width="440" height="474" fill="#97d7a4"/>
+    <rect x="111" y="226" width="430" height="363" fill="#192d30"/>
+    <text x="326" y="189" fill="#192d30" text-anchor="middle" font-size="44">A · Local</text>
+    <text x="326" y="328" fill="#f4efdf" text-anchor="middle" font-size="42">320 × 256</text>
+    <text x="326" y="425" fill="#f4efdf" text-anchor="middle" font-size="42">16-bit</text>
+    <text x="326" y="522" fill="#f4efdf" text-anchor="middle" font-size="42">Window</text>
+    <rect x="734" y="120" width="440" height="474" fill="#89bdf3"/>
+    <rect x="739" y="226" width="430" height="363" fill="#192d30"/>
+    <text x="954" y="189" fill="#192d30" text-anchor="middle" font-size="44">B · Online</text>
+    <text x="954" y="328" fill="#f4efdf" text-anchor="middle" font-size="42">320 × 256</text>
+    <text x="954" y="425" fill="#f4efdf" text-anchor="middle" font-size="42">16-bit</text>
+    <text x="954" y="522" fill="#f4efdf" text-anchor="middle" font-size="42">Window</text>
+  </g>
+</svg>

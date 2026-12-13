@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace">
+    <rect x="110" y="95" width="36" height="36" fill="#97d7a4"/>
+    <text x="170" y="128" fill="#f4efdf" text-anchor="start" font-size="40">Graphics</text>
+    <rect x="490" y="95" width="36" height="36" fill="#fa8973"/>
+    <text x="550" y="128" fill="#f4efdf" text-anchor="start" font-size="40">CPU, memory, audio</text>
+    <text x="110" y="275" fill="#f4efdf" text-anchor="start" font-size="40">1.1.0</text>
+    <text x="1170" y="275" fill="#f4efdf" text-anchor="end" font-size="40">2,184 tests</text>
+    <rect x="110" y="310" width="734" height="106" fill="#97d7a4"/>
+    <rect x="844" y="310" width="326" height="106" fill="#fa8973"/>
+    <text x="477" y="377" fill="#192d30" text-anchor="middle" font-size="40">1,512</text>
+    <text x="110" y="535" fill="#f4efdf" text-anchor="start" font-size="40">1.1.1</text>
+    <text x="1170" y="535" fill="#f4efdf" text-anchor="end" font-size="40">1,528 tests</text>
+    <rect x="110" y="570" width="734" height="106" fill="#97d7a4"/>
+    <rect x="844" y="570" width="8" height="106" fill="#fa8973"/>
+    <text x="477" y="637" fill="#192d30" text-anchor="middle" font-size="40">1,512</text>
+    <text x="1007" y="377" fill="#192d30" text-anchor="middle" font-size="40">672</text>
+    <rect x="868" y="622" width="76" height="3" fill="#fa8973"/>
+    <text x="967" y="637" fill="#fa8973" text-anchor="start" font-size="40">16</text>
+  </g>
+</svg>

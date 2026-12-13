@@ -1,0 +1,29 @@
+---
+layout: default
+title: DruidFire
+permalink: /druidfire/
+description: "A benchmark suite for classic Amigas. Run 52 tests, compare two machines and see how much time a frame spends getting to the screen."
+image: /assets/images/druidfire/frame.svg
+---
+<div class="folio shell">
+  <header class="folio-intro">
+    <div>
+      <p class="folio-label">Classic Amiga · 68k</p>
+      <h1>DruidFire</h1>
+      <p class="folio-lead">I wrote DruidFire while working on <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a>. It lets me time the same piece of code on different Amigas and see where a frame spends its time.</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k/releases/latest/download/druidfire.lha">Download DruidFire for Amiga</a> · <a class="folio-link" href="https://druidscave.alwaysdata.net/">Browse and compare results</a>
+      <p>AmigaOS 3.x, 68020 or later with an FPU. The Workbench application needs RTG. The archive includes the AmigaShell version and both programs have SDL built in.</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">Source and build instructions</a> · <a class="folio-link" href="https://aminet.net/package/util/moni/druidfire">Aminet</a>
+    </div>
+    <figure class="study">
+      <img src="{{ '/assets/images/druidfire/frame.svg' | relative_url }}" width="1280" height="800" alt="A screen fill spends 1.26 milliseconds on presentation. A rotozoomer spends 0.60 milliseconds.">
+      <figcaption>Two rows from the DrUiD Cave sample in DruidFire 1.0.</figcaption>
+    </figure>
+  </header>
+  <section class="folio-section">
+    <h2>Development notes</h2>
+    <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/druidfire-' %}
+      <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endif %}{% endfor %}</ul>
+  </section>
+</div>
