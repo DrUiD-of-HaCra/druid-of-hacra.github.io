@@ -23,6 +23,13 @@ description: "My personal project notebook. Games, software and notes on how thi
         <a class="folio-link" href="{{ '/opensynd/' | relative_url }}">Discover OpenSynd</a> · <a class="folio-link" href="{{ site.game_download }}">Download {{ site.game_version }} for Windows</a>
       </div>
     </div>
+    <div class="project-spread folio-section">
+      <a href="{{ '/sdl12-rtg/' | relative_url }}" aria-label="View the SDL12-RTG project"><img src="{{ '/assets/images/sdl12/blit.svg' | relative_url }}" width="1280" height="800" alt="Moving three colour channels from XRGB to RGBX."></a>
+      <div><p class="folio-label">Classic Amiga · 68k</p><h3>SDL12-RTG</h3>
+        <p>I wanted to port a few games to the Amiga. To find out where the frame time was going, I built DruidFire and started working through SDL 1.2, one slow routine at a time.</p>
+        <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">Follow the SDL port</a>
+      </div>
+    </div>
   </section>
   <section class="folio-section"><h2>Recent notes</h2><ul class="note-index">{% for post in site.posts limit:3 %}
     <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}</ul>

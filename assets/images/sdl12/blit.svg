@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace" font-size="40" fill="#f3ecdb">
+    <text x="155" y="146">XRGB</text><text x="155" y="502">RGBX</text>
+    <g id="rgb"><path fill="#fa8973" d="M400 180h230v136H400z"/><path fill="#97d7a4" d="M645 180h230v136H645z"/><path fill="#89bdf3" d="M890 180h230v136H890z"/>
+      <text x="515" y="275" fill="#192d30" font-size="80" text-anchor="middle">R<tspan x="760">G</tspan><tspan x="1005">B</tspan></text>
+    </g>
+    <use href="#rgb" y="356" x="-245"/>
+    <g fill="#385055"><path d="M155 180h230v136H155zM890 536h230v136H890z"/></g>
+    <g text-anchor="middle" font-size="80"><text x="270" y="275">X</text><text x="1005" y="631">X</text></g>
+    <path d="M515 335l-245 180m6-36-6 36 38 3m452-183L515 515m6-36-6 36 38 3m452-183L760 515m6-36-6 36 38 3" fill="none" stroke="#f3ecdb" stroke-width="6"/>
+  </g>
+</svg>

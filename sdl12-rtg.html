@@ -1,0 +1,20 @@
+---
+layout: default
+title: SDL12-RTG
+permalink: /sdl12-rtg/
+description: "Porting games to classic Amigas with RTG graphics. My notes on DruidFire and SDL 1.2 for 68k."
+---
+<div class="folio shell">
+  <header class="folio-intro">
+    <div><p class="folio-label">Classic Amiga · 68k</p><h1>SDL12-RTG</h1>
+      <p class="folio-lead">I’m working on SDL 1.2 for AmigaOS 3.x so I can bring more games to the classic Amiga. I use DruidFire to measure what happens between drawing a frame and seeing it on screen.</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG">SDL12-RTG on GitHub</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">DruidFire</a>
+    </div>
+    <figure class="study"><img src="{{ '/assets/images/sdl12/flip.svg' | relative_url }}" width="1280" height="800" alt="Reducing a frame from two palette conversions to one."><figcaption>Presenting an 8-bit frame on a 32-bit Workbench.</figcaption></figure>
+  </header>
+  <section class="folio-section"><h2>Development notes</h2>
+    <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/sdl12-rtg-' %}
+      <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endif %}{% endfor %}</ul>
+  </section>
+</div>

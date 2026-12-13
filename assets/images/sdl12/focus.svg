@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace" font-size="40" fill="#f4efdf">
+    <text x="100" y="171">Active</text><text x="682" y="171">Inactive</text>
+    <g id="desktop">
+      <rect x="100" y="216" width="498" height="430" fill="#395458"/>
+      <rect x="146" y="269" width="328" height="310" fill="#192d30" stroke="currentColor" stroke-width="8"/>
+      <path d="M146 269h328v46H146z" fill="currentColor"/>
+      <path d="M185 480h206" stroke="#f4efdf" stroke-width="6" stroke-dasharray="14 14"/>
+    </g>
+    <g color="#97d7a4"><use href="#desktop"/></g>
+    <use href="#desktop" x="582" color="#9daba8"/>
+    <path d="M973 480h126" stroke="#f4efdf" stroke-width="6" stroke-dasharray="14 14"/>
+    <path id="pointer" d="M400 445v109l28-28 19 43 23-10-19-43h39z" stroke="#192d30" stroke-width="5"/>
+    <use href="#pointer" x="694"/>
+  </g>
+</svg>

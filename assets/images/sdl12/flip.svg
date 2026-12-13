@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g fill="#f4efdf" font-family="monospace" font-size="44">
+    <text x="112" y="153">320 × 200 · Palette lookups</text>
+    <text x="112" y="288">Before</text><text x="1168" y="288" text-anchor="end">128,000</text>
+    <path d="M112 320h1056v100H112z" fill="#fa8973"/>
+    <path d="M640 320v100" stroke="#192d30" stroke-width="7"/>
+    <text x="112" y="554">After</text><text x="1168" y="554" text-anchor="end">64,000</text>
+    <path d="M112 586h528v100H112z" fill="#97d7a4"/>
+  </g>
+</svg>
