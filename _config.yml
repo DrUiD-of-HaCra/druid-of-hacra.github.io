@@ -7,9 +7,9 @@ timezone: Europe/Warsaw
 author: "DrUiD / HaCra"
 repository: DrUiD-of-HaCra/druid-of-hacra.github.io
 game_repository: "https://github.com/DrUiD-of-HaCra/OpenSynd"
-game_version: "0.9.2"
-game_release: "https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.2"
-game_download: "https://github.com/DrUiD-of-HaCra/OpenSynd/releases/download/v0.9.2/OpenSynd-0.9.2-Windows-x64.zip"
+game_version: "0.9.3"
+game_release: "https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.3"
+game_download: "https://github.com/DrUiD-of-HaCra/OpenSynd/releases/download/v0.9.3/OpenSynd-0.9.3-Windows-x64.zip"
 github_profile: "https://github.com/DrUiD-of-HaCra"
 permalink: /devlog/:title/
 markdown: kramdown
