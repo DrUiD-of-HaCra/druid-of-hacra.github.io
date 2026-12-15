@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title description">
+  <title id="title">Two consecutive SDL_SemPost calls</title>
+  <desc id="description">In r3 the same signal bit could be set twice in worker A while B slept. In r4 the first post reserves a count for A and the next one goes to B.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="4" markerHeight="4" refX="3.1" refY="2" orient="auto">
+      <path d="M0 0 3.5 2 0 4Z" fill="#f3eedf"/>
+    </marker>
+    <g id="posts" fill="#f3eedf">
+      <rect x="0" y="0" width="200" height="88" rx="8"/>
+      <rect x="0" y="140" width="200" height="88" rx="8"/>
+      <g fill="#192d30" text-anchor="middle" font-size="35" font-weight="bold">
+        <text x="100" y="56">Post 1</text>
+        <text x="100" y="196">Post 2</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace" fill="#f3eedf">
+    <g font-size="34" font-weight="bold">
+      <text x="82" y="97" fill="#ff927b">r3</text>
+      <text x="82" y="470" fill="#9ce3b0">r4</text>
+    </g>
+    <path d="M80 400H1200" stroke="#587074" stroke-width="2"/>
+    <use href="#posts" x="202" y="96"/>
+    <use href="#posts" x="202" y="470"/>
+    <g fill="none" stroke="#f3eedf" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)">
+      <path d="M425 140H755"/>
+      <path d="M425 280C591 280 573 167 755 167"/>
+      <path d="M425 514H755"/>
+      <path d="M425 654H755"/>
+    </g>
+    <g fill="#9ce3b0">
+      <rect x="787" y="96" width="412" height="88" rx="8"/>
+      <rect x="787" y="470" width="412" height="88" rx="8"/>
+      <rect x="787" y="610" width="412" height="88" rx="8"/>
+    </g>
+    <rect x="787" y="236" width="412" height="88" rx="8" fill="#ff927b"/>
+    <g font-size="34" text-anchor="middle" fill="#192d30">
+      <text x="993" y="152">A   signalled</text>
+      <text x="993" y="292">B   asleep</text>
+      <text x="993" y="526">A   signalled</text>
+      <text x="993" y="666">B   signalled</text>
+    </g>
+  </g>
+</svg>
