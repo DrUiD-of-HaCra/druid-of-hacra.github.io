@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title description">
+  <title id="title">Time to open AHI in SDL12-RTG</title>
+  <desc id="description">Five runs per build. The median time was 137 ms with r4 static, 65 ms with r5 static and 67 ms with r5 shared.</desc>
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace" fill="#f3eedf">
+    <text x="74" y="106" font-size="54" font-weight="bold">SDL_OpenAudio()</text>
+    <text x="76" y="164" font-size="33" fill="#bad0cb">AHI · stereo · 22,050 Hz · 512 frames</text>
+    <g fill="#9ce3b0">
+      <path d="M898 99h48l12-24 16 48 18-61 17 74 21-97 20 121 18-91 18 51 18-38 15 17h82" fill="none" stroke="#9ce3b0" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <path d="M74 216H1206M74 682H1206" stroke="#577377" stroke-width="2"/>
+    <path d="M326 260V612M566 260V612M806 260V612M1046 260V612" stroke="#577377" stroke-width="2"/>
+    <g font-size="37">
+      <text x="74" y="332">r4 static</text>
+      <text x="74" y="462">r5 static</text>
+      <text x="74" y="592">r5 shared</text>
+    </g>
+    <rect x="326" y="277" width="657.6" height="82" fill="#ff927b"/>
+    <rect x="326" y="407" width="312" height="82" fill="#9ce3b0"/>
+    <rect x="326" y="537" width="321.6" height="82" fill="#9ce3b0"/>
+    <g font-size="42" font-weight="bold" stroke="#192d30" stroke-width="9" paint-order="stroke">
+      <text x="1008" y="332">137 ms</text>
+      <text x="662" y="462">65 ms</text>
+      <text x="672" y="592">67 ms</text>
+    </g>
+    <g font-size="30" text-anchor="middle" fill="#bad0cb">
+      <text x="326" y="657">0</text>
+      <text x="566" y="657">50</text>
+      <text x="806" y="657">100</text>
+      <text x="1046" y="657">150 ms</text>
+    </g>
+    <text x="74" y="750" font-size="34" fill="#bad0cb">Median of 5 runs · WinUAE 68060 + JIT</text>
+  </g>
+</svg>

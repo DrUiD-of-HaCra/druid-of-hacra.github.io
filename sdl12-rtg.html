@@ -9,10 +9,10 @@ description: "Porting games to classic Amigas with RTG graphics. My notes on Dru
     <div><p class="folio-label">Classic Amiga · 68k</p><h1>SDL12-RTG</h1>
       <p class="folio-lead">I’m working on SDL 1.2 for AmigaOS 3.x so I can bring more games to the classic Amiga. I use DruidFire to measure what happens between drawing a frame and seeing it on screen.</p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/tree/rtg-dev">SDL12-RTG source</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">DruidFire</a>
-      <p>SDL 1.2.14 r4 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
-      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-r4">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r4">Shared library and SDK</a>
+      <p>SDL 1.2.14 r5 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-r5">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r5">Shared library and SDK</a>
     </div>
-    <figure class="study"><img src="{{ '/assets/images/sdl12/wake.svg' | relative_url }}" width="1280" height="800" alt="Two SDL semaphore posts now wake two waiting workers."><figcaption>What happens when two semaphore posts arrive before the next task switch.</figcaption></figure>
+    <figure class="study"><img src="{{ '/assets/images/sdl12/ahi.svg' | relative_url }}" width="1280" height="800" alt="AHI startup took 137 ms in r4 static, 65 ms in r5 static and 67 ms in r5 shared."><figcaption>Opening AHI in SDL12-RTG, measured in WinUAE.</figcaption></figure>
   </header>
   <section class="folio-section"><h2>Development notes</h2>
     <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/sdl12-rtg-' %}
