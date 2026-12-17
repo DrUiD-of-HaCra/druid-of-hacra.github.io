@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 320 200" role="img" aria-labelledby="title desc">
+  <title id="title">Three sprite draws in SDL12-RTG</title>
+  <desc id="desc">The blue tiles show through the middle gold disc and gradually disappear from left to right in the third.</desc>
+  <defs>
+    <pattern id="tiles" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#1b2c4b"/>
+      <path d="M10 0h10v10H10zM0 10h10v10H0z" fill="#476b91"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#ffbe3e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffbe3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#tiles)"/>
+  <g fill="#ffbe3e">
+    <circle cx="60" cy="100" r="39.5"/>
+    <circle cx="160" cy="100" r="39.5" opacity=".5"/>
+    <circle cx="260" cy="100" r="39.5" fill="url(#fade)"/>
+  </g>
+</svg>
