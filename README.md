@@ -89,3 +89,13 @@ in WinUAE with SDL12RTG.library 1.7. The full, double and sprint PNGs
 show the same scripted samples 036 and 143 with 16 cars. Full sample 190
 shows the profiler. The capture build saves the 320 × 200 SDL surface
 as BMP. The timing runs used the regular executable without BMP writes.
+
+### ROLLER depth tests
+
+The six z-*.png screenshots in assets/images/roller come from introcheck
+in the local Full build with the switchable renderer on WinUAE. Each
+320 by 200 capture uses its original pixel indices and the SDL display
+palette. The HUD is drawn after capture. Track5Cars SHA-256 is
+b08c6e396712c25bca731b2cfc99f30aad0341ac0ab60facfa1b061fbf84c062.
+The data in assets/roller-z-buffer.csv groups the 20 Full runs from the
+separate experimental builds and six runs of the public Demo executable.

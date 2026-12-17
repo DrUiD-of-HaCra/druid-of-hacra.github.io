@@ -1,0 +1,27 @@
+edition,scene,mode,window,music,run_order,frames,ms,fps
+Full,intro,Z32,foreground,yes,1,180,15531,11.59
+Full,intro,Z32 loop and cache,foreground,yes,2,180,15362,11.717
+Full,intro,Z16,foreground,yes,3,180,15837,11.366
+Full,intro,Hybrid,foreground,yes,4,180,14702,12.243
+Full,intro,Off sorted,foreground,yes,5,180,12639,14.242
+Full,intro,Off sorted,foreground,yes,6,180,12214,14.737
+Full,intro,Hybrid,foreground,yes,7,180,14550,12.371
+Full,intro,Z16,foreground,yes,8,180,15214,11.831
+Full,intro,Z32 loop and cache,foreground,yes,9,180,15603,11.536
+Full,intro,Z32,foreground,yes,10,180,15573,11.558
+Full,race,Off sorted,foreground,yes,11,45,4388,10.255
+Full,race,Hybrid,foreground,yes,12,45,5338,8.43
+Full,race,Z16,foreground,yes,13,45,5733,7.849
+Full,race,Z32 loop and cache,foreground,yes,14,45,5730,7.853
+Full,race,Z32,foreground,yes,15,45,5551,8.107
+Full,race,Z32,foreground,yes,16,45,5957,7.554
+Full,race,Z32 loop and cache,foreground,yes,17,45,5829,7.72
+Full,race,Z16,foreground,yes,18,45,5788,7.775
+Full,race,Hybrid,foreground,yes,19,45,5595,8.043
+Full,race,Off sorted,foreground,yes,20,45,4500,10.0
+Demo,intro,Z32,background,no,1,180,16999,10.589
+Demo,intro,Hybrid,background,no,2,180,15597,11.541
+Demo,intro,Off sorted,background,no,3,180,13483,13.350
+Demo,intro,Off sorted,background,no,4,180,12470,14.435
+Demo,intro,Hybrid,background,no,5,180,14751,12.203
+Demo,intro,Z32,background,no,6,180,15665,11.491

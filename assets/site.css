@@ -1345,3 +1345,32 @@ img[src*="/images/roller/"] {
         display: none;
     }
 }
+
+@supports selector(label:has(input:checked)) {
+    .z-test:has(#z-250:checked) .z-72,
+    .z-test:not(:has(#z-250:checked)) .z-250,
+    .z-test:has(#z-hybrid:checked, #z-off:checked) .z32,
+    .z-test:not(:has(#z-hybrid:checked)) .hybrid,
+    .z-test:not(:has(#z-off:checked)) .off {
+        display: none;
+    }
+}
+
+.z-test ~ table {
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+    border-collapse: collapse;
+}
+
+.z-test ~ table :is(th, td) {
+    padding: .5rem .3rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.z-test ~ table :is(th, td):first-child {
+    text-align: left;
+}
+
+.z-test ~ table :is(th, td):nth-child(n+2) {
+    text-align: right;
+}
