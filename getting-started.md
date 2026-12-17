@@ -2,17 +2,17 @@
 layout: post
 title: Getting started with OpenSynd
 permalink: /getting-started/
-description: "Download OpenSynd 0.9.4 for Windows, point it at your Syndicate data, and start playing."
+description: "Download OpenSynd 0.9.5 for Windows, point it at your Syndicate data, and start playing."
 category_label: Setup guide
 date: 2026-12-13 10:00:00 +0100
 ---
-## Download OpenSynd 0.9.4
+## Download OpenSynd 0.9.5
 
-**Stage 6 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
+**Stage 7 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
 
-- [Download OpenSynd 0.9.4 for Windows]({{ site.game_download }}).
+- [Download OpenSynd 0.9.5 for Windows]({{ site.game_download }}).
 - [Release notes and SHA256 checksums]({{ site.game_release }}).
-- [Browse the source code]({{ site.game_repository }}/tree/v0.9.4).
+- [Browse the source code]({{ site.game_repository }}/tree/v0.9.5).
 
 ## What you need
 
@@ -22,7 +22,7 @@ date: 2026-12-13 10:00:00 +0100
 
 ## Install and launch
 
-1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.4`.
+1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.5`.
 2. Open `freesynd.ini` in that folder with a text editor.
 3. Set `data_dir` to the full path of your own game's `SYNDICAT\DATA` directory, without quotation marks. For example:
 
@@ -47,7 +47,7 @@ The ZIP includes the executable, runtime libraries and engine assets. Original S
 
 Building is optional. It requires Visual Studio with Desktop development with C++, a Windows SDK, the CMake tools for Windows component, Python 3 on PATH, and an internet connection for the first dependency download.
 
-Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.4), open PowerShell in its directory, then run:
+Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.5), open PowerShell in its directory, then run:
 
 ```powershell
 .\build.ps1
@@ -62,10 +62,10 @@ Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.4),
 
 ## What has been checked
 
-- The Windows x64 release passed all eight automated test suites.
-- The packaged game ran with GOG Syndicate Plus data in Far East, Western Europe and the Midwest. We checked the time and weather previews, zoom and the return to 1× with Home.
-- Settings saved the WEATHER and REVEAL AGENTS switches in the player profile.
-- [Watch the lighting and rain captures]({{ '/devlog/the-same-street-after-dark/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.4/README.md#controls).
+- I ran the packaged Windows x64 game with Syndicate Plus data from GOG and checked boarding, driving and leaving a car in Central Europe.
+- Seven of eight automated suites passed. In the remaining suite, 84 of 85 cases passed.
+- **Known issue P126.** A calm gangster picks up a weapon but leaves it holstered. The failing test expects immediate selection. We plan to resolve this in Stage 8.
+- [Watch the city in motion]({{ '/devlog/whos-driving/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.5/README.md#controls).
 
 Full-campaign verification and American Revolt remain open. Linux and macOS have not been tested for this snapshot.
 
@@ -73,7 +73,7 @@ Full-campaign verification and American Revolt remain open. Linux and macOS have
 
 Use the [OpenSynd issue tracker]({{ site.game_repository }}/issues). Include:
 
-- The version or commit: **0.9.4** for this release.
+- The version or commit: **0.9.5** for this release.
 - Your Windows version and game-data edition.
 - What you did, what you expected and what happened.
 - A screenshot or relevant error message, if available.

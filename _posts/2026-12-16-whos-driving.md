@@ -2,11 +2,12 @@
 title: "Who’s driving?"
 permalink: /devlog/whos-driving/
 date: 2026-12-16 12:00:00 +0100
-category_label: Stage 7 · Preview
+updated: 2026-12-17
+category_label: Stage 7 · Released
 description: "Four agents, one car and a short drive through Central Europe in OpenSynd 0.9.5."
 image: /assets/images/stage7/driver.png
 image_alt: "The four agents ride together in the rain. Agent 3 occupies the top left square."
-image_caption: "Central Europe at midnight, captured from the OpenSynd 0.9.5 review build using Syndicate Plus data from GOG."
+image_caption: "Central Europe at midnight, captured from OpenSynd 0.9.5 using Syndicate Plus data from GOG."
 ---
 
 I selected all four agents, clicked the car and watched number three get behind the wheel. The number in the top left square tells me whose orders will move the car.
@@ -16,7 +17,9 @@ I selected all four agents, clicked the car and watched number three get behind 
   <figcaption>Central Europe at midnight · 1.5× zoom · Rain preview, real-time playback.</figcaption>
 </figure>
 
-I recorded all three clips in the Stage 7 review build. [OpenSynd 0.9.4](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.4) is the current public download. It includes the lighting and weather shown here. The new traffic and pedestrian behaviour is still in testing.
+[Download OpenSynd 0.9.5 for Windows](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/download/v0.9.5/OpenSynd-0.9.5-Windows-x64.zip) · [Release notes](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.5) · [Keyboard and mouse controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.5/README.md#controls)
+
+**Known issue P126.** In 0.9.5 a calm gangster picks up a weapon but leaves it holstered. One automated test expects the gangster to equip it immediately. I plan to resolve this in Stage 8.
 
 I started working on OpenSynd in September. This part of the reveal brings together some changes to the way people get around the city. I went back to the same stretch of road with the previous build to see how much I could tell about a parked car before sending anyone over.
 
