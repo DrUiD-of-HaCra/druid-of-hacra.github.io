@@ -1258,3 +1258,90 @@ figcaption {
     .bio-section h2 { margin: 0; }
     .note-index li { grid-template-columns: 1fr; gap: .2rem; }
 }
+
+/* Keep the position and timing displays at the top of the original frame. */
+img[src*="/images/roller/"] {
+    aspect-ratio: 8 / 5;
+    image-rendering: pixelated;
+    max-height: none;
+    height: auto;
+}
+
+
+/* Compare the same replay samples without changing scroll position. */
+.roller-compare {
+    max-width: 640px;
+    margin: 2rem auto;
+    scroll-margin-top: 5rem;
+}
+
+.roller-compare fieldset {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    min-width: 0;
+    gap: .4rem;
+    padding: 0;
+    border: 0;
+    margin: 0 0 .75rem;
+}
+
+.roller-compare .roller-scene {
+    grid-template-columns: 1fr 1fr;
+}
+
+.roller-compare legend {
+    font-size: .9rem;
+    color: var(--muted);
+    padding: 0 0 .35rem;
+}
+
+.roller-compare label {
+    position: relative;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    cursor: pointer;
+    text-align: center;
+    font: 600 clamp(.8rem, 3vw, 1rem)/1.45 var(--body);
+    padding: .65rem 0;
+}
+
+.roller-compare label strong {
+    display: block;
+    font-variant-numeric: tabular-nums;
+}
+
+.roller-compare img {
+    display: block;
+    height: auto;
+    margin: 0;
+}
+
+@supports selector(label:has(input:checked)) {
+    .roller-compare input {
+        position: absolute;
+        opacity: 0;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        cursor: pointer;
+    }
+
+    .roller-compare label:has(:checked) {
+        color: var(--accent);
+        border-color: var(--accent);
+    }
+
+    .roller-compare label:has(:focus-visible) {
+        outline: 2px solid var(--text);
+        outline-offset: 2px;
+    }
+
+    .roller-compare:has(#roller-tunnel:checked) .roller-start,
+    .roller-compare:not(:has(#roller-tunnel:checked)) .roller-turn,
+    .roller-compare:has(#roller-double:checked, #roller-sprint:checked) .view-full,
+    .roller-compare:not(:has(#roller-double:checked)) .view-double,
+    .roller-compare:not(:has(#roller-sprint:checked)) .view-sprint {
+        display: none;
+    }
+}

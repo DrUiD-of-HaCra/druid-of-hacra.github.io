@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" role="img" aria-labelledby="title desc">
+<title id="title">Track five on the 68060 profile</title>
+<desc id="desc">Average frames per second for each successive group of 100 frames in three WinUAE SPRINT runs. The dashed line marks 10 fps.</desc>
+<rect width="640" height="350" rx="8" fill="#121c28"/>
+<g font-family="sans-serif" font-size="17" fill="#ebeff5">
+<text x="20" y="30" font-weight="bold">FPS</text>
+<path d="M132 24h24" stroke="#91baff" stroke-width="4"/><text x="164" y="30">r5 first</text>
+<path d="M292 24h24" stroke="#ffba62" stroke-width="4"/><text x="324" y="30">r5 repeat</text>
+<path d="M452 24h24" stroke="#56e2b9" stroke-width="4"/><text x="484" y="30">r6 dev</text>
+<text x="43" y="288.0" text-anchor="end">0</text><path d="M55 282.0H618" stroke="#425063"/>
+<text x="43" y="251.33333333333334" text-anchor="end">5</text><path d="M55 245.33333333333334H618" stroke="#425063"/>
+<text x="43" y="214.66666666666669" text-anchor="end">10</text><path d="M55 208.66666666666669H618" stroke="#e1e9f2" stroke-dasharray="6 6"/>
+<text x="43" y="178.0" text-anchor="end">15</text><path d="M55 172.0H618" stroke="#425063"/>
+<text x="43" y="141.33333333333334" text-anchor="end">20</text><path d="M55 135.33333333333334H618" stroke="#425063"/>
+<text x="43" y="104.66666666666666" text-anchor="end">25</text><path d="M55 98.66666666666666H618" stroke="#425063"/>
+<text x="43" y="68.0" text-anchor="end">30</text><path d="M55 62.0H618" stroke="#425063"/>
+<text x="73" y="308" text-anchor="middle">100</text>
+<text x="131" y="308" text-anchor="middle">200</text>
+<text x="189" y="308" text-anchor="middle">300</text>
+<text x="247" y="308" text-anchor="middle">400</text>
+<text x="305" y="308" text-anchor="middle">500</text>
+<text x="363" y="308" text-anchor="middle">600</text>
+<text x="421" y="308" text-anchor="middle">700</text>
+<text x="479" y="308" text-anchor="middle">800</text>
+<text x="537" y="308" text-anchor="middle">900</text>
+<text x="595" y="308" text-anchor="middle">1000</text>
+<polyline points="73,205.18 131,219.58 189,228.99 247,201.22 305,199.88 363,205.7 421,216.34 479,222.23 537,228.82 595,235.32" fill="none" stroke="#91baff" stroke-width="3"/>
+<circle cx="73" cy="205.18" r="4" fill="#91baff"/>
+<circle cx="131" cy="219.58" r="4" fill="#91baff"/>
+<circle cx="189" cy="228.99" r="4" fill="#91baff"/>
+<circle cx="247" cy="201.22" r="4" fill="#91baff"/>
+<circle cx="305" cy="199.88" r="4" fill="#91baff"/>
+<circle cx="363" cy="205.7" r="4" fill="#91baff"/>
+<circle cx="421" cy="216.34" r="4" fill="#91baff"/>
+<circle cx="479" cy="222.23" r="4" fill="#91baff"/>
+<circle cx="537" cy="228.82" r="4" fill="#91baff"/>
+<circle cx="595" cy="235.32" r="4" fill="#91baff"/>
+<polyline points="73,185.83 131,179.05 189,127.48 247,71.09 305,86.91 363,78.13 421,113.92 479,120.08 537,126.83 595,142.16" fill="none" stroke="#ffba62" stroke-width="3"/>
+<circle cx="73" cy="185.83" r="4" fill="#ffba62"/>
+<circle cx="131" cy="179.05" r="4" fill="#ffba62"/>
+<circle cx="189" cy="127.48" r="4" fill="#ffba62"/>
+<circle cx="247" cy="71.09" r="4" fill="#ffba62"/>
+<circle cx="305" cy="86.91" r="4" fill="#ffba62"/>
+<circle cx="363" cy="78.13" r="4" fill="#ffba62"/>
+<circle cx="421" cy="113.92" r="4" fill="#ffba62"/>
+<circle cx="479" cy="120.08" r="4" fill="#ffba62"/>
+<circle cx="537" cy="126.83" r="4" fill="#ffba62"/>
+<circle cx="595" cy="142.16" r="4" fill="#ffba62"/>
+<polyline points="73,183.45 131,149.51 189,207.47 247,199.6 305,196.41 363,209.33 421,218.71 479,215.97 537,228.56 595,234.33" fill="none" stroke="#56e2b9" stroke-width="3"/>
+<circle cx="73" cy="183.45" r="4" fill="#56e2b9"/>
+<circle cx="131" cy="149.51" r="4" fill="#56e2b9"/>
+<circle cx="189" cy="207.47" r="4" fill="#56e2b9"/>
+<circle cx="247" cy="199.6" r="4" fill="#56e2b9"/>
+<circle cx="305" cy="196.41" r="4" fill="#56e2b9"/>
+<circle cx="363" cy="209.33" r="4" fill="#56e2b9"/>
+<circle cx="421" cy="218.71" r="4" fill="#56e2b9"/>
+<circle cx="479" cy="215.97" r="4" fill="#56e2b9"/>
+<circle cx="537" cy="228.56" r="4" fill="#56e2b9"/>
+<circle cx="595" cy="234.33" r="4" fill="#56e2b9"/>
+<text x="330" y="337" text-anchor="middle">Last frame in each group of 100</text></g></svg>

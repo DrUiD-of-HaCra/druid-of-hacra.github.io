@@ -4,18 +4,19 @@ The public website of **DrUiD / HaCra**, built with Jekyll and hosted on
 GitHub Pages at <https://druid-of-hacra.github.io>.
 
 - HaCra is the home for the author's projects and their development notes.
-- OpenSynd is the first project presented on the site.
+- OpenSynd was the first project on the site.
 - Add other projects with their own pages and clearly identified devlog entries.
 
 ## Content
 
 - `index.html`: home page.
+- `roller-amiga.html` covers the public track 5 demo of Fatal Racing and local performance tests.
 - `opensynd.html`: project overview and release status.
 - `devlog.html`: development journal index.
 - `_posts/`: blog entries written in Markdown.
 - `about.md`: the author's motivation and approach.
 - `getting-started.md`: requirements and setup instructions.
-- `assets/images/`: real screenshots of identified OpenSynd builds.
+- `assets/images/`: screenshots and illustrations with project-specific provenance.
 - `_layouts/` and `assets/site.css`: shared page structure and visual design.
 
 ## Add a post
@@ -63,3 +64,28 @@ updates the live site. `_site/` and local dependencies are not committed.
 
 Syndicate and its original assets belong to their respective rights holders.
 OpenSynd is an independent fan project based on FreeSynd.
+
+### ROLLER for Amiga
+
+The first three images under assets/images/roller/ were captured in WinUAE on
+15 December 2026. They show the RC1 68060 build at 320 × 200 with RTG.
+The conversion from BMP to PNG preserves every pixel. The frame counter
+in these automated runs is unsuitable for hardware comparisons.
+
+* grid.png shows Full introsmoke frame setup15 with sixteen cars.
+* start.png shows Full smoke frame 46 on track 5 with five cars.
+* profile.png shows Demo smoke frame 29 with the timing display enabled.
+
+Track5Cars SHA-256 for each capture group
+
+* Full (JIT on) — 4dc4fdd5b2afe130d3d9fb91a1eec15653fa33ce8076b1ea1d5146b7c9c87449
+* Demo (JIT off) — 35b68c408a8e3eaa774fb2450e4a9a8433ef46e53a9a7c579874fb6f282b7e34
+
+The Full build used a local retail installation. Demo used the US Whiplash
+playable demo. Fatal Racing and Whiplash belong to their respective owners.
+
+The 17 December 2026 graphics comparison uses RC1-stereo Full on track 5
+in WinUAE with SDL12RTG.library 1.7. The full, double and sprint PNGs
+show the same scripted samples 036 and 143 with 16 cars. Full sample 190
+shows the profiler. The capture build saves the 320 × 200 SDL surface
+as BMP. The timing runs used the regular executable without BMP writes.
