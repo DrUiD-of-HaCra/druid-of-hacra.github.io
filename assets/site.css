@@ -1356,6 +1356,57 @@ img[src*="/images/roller/"] {
     }
 }
 
+.article-cover img[src$="/three-at-100.svg"] {
+    height: auto;
+    max-height: none;
+    image-rendering: auto;
+}
+
+.roller-cpu {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(.85rem, 2.4vw, 1.05rem);
+}
+
+.roller-cpu caption {
+    text-align: left;
+    padding-bottom: .7rem;
+}
+
+.roller-cpu :is(th, td) {
+    text-align: right;
+    padding: .55rem .2rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.roller-cpu th:first-child {
+    width: 34%;
+    text-align: left;
+}
+
+.roller-cpu small {
+    display: block;
+    color: var(--muted);
+    font-weight: normal;
+}
+
+.roller-cpu tbody tr:nth-child(2) {
+    background: var(--panel);
+    color: var(--accent);
+}
+
+@media (max-width: 580px) {
+    .roller-cpu thead th:not(:first-child) {
+        font-size: 0;
+    }
+
+    .roller-cpu thead small {
+        font-size: .78rem;
+    }
+}
+
 .z-test ~ table {
     width: 100%;
     font-variant-numeric: tabular-nums;

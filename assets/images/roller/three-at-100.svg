@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<title>Three at 100 MHz</title>
+<rect width="1280" height="800" fill="#101d15"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#edf6ee">
+<text x="54" y="86" font-family="Georgia,serif" font-size="62">Three at 100 MHz</text>
+<text x="1220" y="78" text-anchor="end" font-size="27" fill="#acbfad">486 DX4 = 100%</text>
+<rect x="56" y="132" width="24" height="24" fill="#72f94b"/><text x="94" y="155" font-size="31">Dhrystone 2</text>
+<rect x="446" y="132" width="24" height="24" fill="#7edaf9"/><text x="484" y="155" font-size="31">Whetstone SP</text>
+<rect x="836" y="132" width="24" height="24" fill="#ffc46f"/><text x="874" y="155" font-size="31">Whetstone DP</text>
+<text x="54" y="282" font-size="36">486 DX4</text><text x="55" y="320" font-size="26" fill="#acbfad">PC</text>
+<rect x="270" y="211" width="300.00" height="31" fill="#72f94b"/><text x="584" y="238" font-size="30">100%</text>
+<rect x="270" y="259" width="300.00" height="31" fill="#7edaf9"/><text x="584" y="286" font-size="30">100%</text>
+<rect x="270" y="307" width="300.00" height="31" fill="#ffc46f"/><text x="584" y="334" font-size="30">100%</text>
+<text x="54" y="459" font-size="36">68060</text><text x="55" y="497" font-size="26" fill="#acbfad">WinUAE</text>
+<rect x="270" y="388" width="505.29" height="31" fill="#72f94b"/><text x="789" y="415" font-size="30">168%</text>
+<rect x="270" y="436" width="393.39" height="31" fill="#7edaf9"/><text x="677" y="463" font-size="30">131%</text>
+<rect x="270" y="484" width="380.26" height="31" fill="#ffc46f"/><text x="664" y="511" font-size="30">127%</text>
+<text x="54" y="636" font-size="36">Pentium</text><text x="55" y="674" font-size="26" fill="#acbfad">PC</text>
+<rect x="270" y="565" width="811.53" height="31" fill="#72f94b"/><text x="1096" y="592" font-size="30">271%</text>
+<rect x="270" y="613" width="758.02" height="31" fill="#7edaf9"/><text x="1042" y="640" font-size="30">253%</text>
+<rect x="270" y="661" width="850.00" height="31" fill="#ffc46f"/><text x="1134" y="688" font-size="30">283%</text>
+<path d="M570 188V709" stroke="#fff" stroke-dasharray="5 6" stroke-width="2"/>
+<text x="54" y="765" font-size="26" fill="#acbfad">The 486 double-precision score is an estimate. Higher scores are better.</text>
+</g>
+</svg>
