@@ -1,0 +1,9 @@
+test,scene,cars,build,frames,ms,fps,p95
+0,maxbench,sprite12,Live11,180,15075,11.9403,116
+1,maxbench,sprite12,Guard64,180,14501,12.4129,115
+2,racebench,sprite12,Guard64,45,4395,10.2389,110
+3,racebench,sprite12,Live11,45,4358,10.3258,106
+4,racebench,sprite12,Live11,45,4387,10.2576,114
+5,racebench,sprite12,Guard64,45,4373,10.2904,106
+6,maxbench,sprite12,Guard64,180,14648,12.2884,114
+7,maxbench,sprite12,Live11,180,15367,11.7134,116
