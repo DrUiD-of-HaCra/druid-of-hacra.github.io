@@ -624,6 +624,47 @@ h3 {
     padding-block:72px 64px;
 }
 
+.opensynd-hero {
+    display:grid;
+    grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+    gap:clamp(2rem, 5vw, 5rem);
+    align-items:center;
+}
+
+.opensynd-hero .hero-actions {
+    gap:1rem;
+}
+
+@media (min-width: 931px) {
+    .page-hero.opensynd-hero h1 {
+        font-size:min(7vw, 6.7rem);
+    }
+}
+
+.opensynd-hero .download-note {
+    color:var(--muted);
+    margin:1.15rem 0;
+    max-width:32rem;
+}
+
+.opensynd-hero img,
+.archive-image img[src$="/opensynd-vhs.png"],
+.article-cover img[src$="/opensynd-vhs.png"] {
+    width:100%;
+    height:auto;
+    aspect-ratio:1260 / 1000;
+    max-width:680px;
+    margin-inline:auto;
+    image-rendering:auto;
+    object-fit:contain;
+}
+
+@media (max-width: 930px) {
+    .opensynd-hero {
+        grid-template-columns:1fr;
+    }
+}
+
 .page-hero h1 {
     margin-bottom:1.75rem;
 }

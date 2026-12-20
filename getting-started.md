@@ -10,8 +10,10 @@ date: 2026-12-13 10:00:00 +0100
 
 **Stage 8 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
 
-- [Download OpenSynd 0.9.6 for Windows]({{ site.game_download }}).
-- [Release notes and SHA256 checksums]({{ site.game_release }}).
+Both downloads contain the same executable. Only the starting settings in `user/user.conf` differ. Choose either ZIP and use its own SHA-256 checksum.
+
+- [Download on itch.io]({{ site.game_itch }}) for fullscreen with Scale to Fit, the intro on first launch and music volume 90. To download for free, choose **Download Now**, then **No thanks, just take me to the downloads**. [itch.io checksum]({{ '/assets/opensynd-0.9.6-itch-sha256.txt' | relative_url }})
+- [Download the GitHub ZIP]({{ site.game_download }}) for a 2× window with the intro off and music volume 100. [GitHub release notes and checksums]({{ site.game_release }})
 - [Browse the source code]({{ site.game_repository }}/tree/v0.9.6).
 
 ## What you need
@@ -40,7 +42,7 @@ The ZIP includes the executable, runtime libraries and engine assets. Original S
 - Settings are stored in `user/user.conf` beside the game.
 - Campaign checkpoints are stored in `user/save/`. Keep that folder when upgrading; extract future releases into a new folder instead of overwriting your profile.
 - These saves preserve campaign checkpoints, **not the exact state of a running mission**.
-- **INTEGER** and **SCALE TO FIT** both preserve the picture's aspect ratio.
+- **INTEGER** and **SCALE TO FIT** both preserve the picture’s 16:10 aspect ratio. On a 16:9 screen, fullscreen leaves a narrow bar on each side.
 - Use **APPLY** to change display settings without restarting. Audio volume changes apply immediately.
 
 ## Building from source
