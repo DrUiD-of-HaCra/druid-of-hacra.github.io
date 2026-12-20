@@ -2,7 +2,7 @@
 title: "Who’s driving?"
 permalink: /devlog/whos-driving/
 date: 2026-12-16 12:00:00 +0100
-updated: 2026-12-17
+updated: 2026-12-20
 category_label: Stage 7 · Released
 description: "Four agents, one car and a short drive through Central Europe in OpenSynd 0.9.5."
 image: /assets/images/stage7/driver.png
@@ -19,7 +19,7 @@ I selected all four agents, clicked the car and watched number three get behind 
 
 [Download OpenSynd 0.9.5 for Windows](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/download/v0.9.5/OpenSynd-0.9.5-Windows-x64.zip) · [Release notes](https://github.com/DrUiD-of-HaCra/OpenSynd/releases/tag/v0.9.5) · [Keyboard and mouse controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.5/README.md#controls)
 
-**Known issue P126.** In 0.9.5 a calm gangster picks up a weapon but leaves it holstered. One automated test expects the gangster to equip it immediately. I plan to resolve this in Stage 8.
+**Known issue P126.** In 0.9.5 a calm gangster picks up a weapon but leaves it holstered. One automated test expects the gangster to equip it immediately. In [Stage 8]({{ '/devlog/a-second-look/' | relative_url }}) I kept the behaviour and corrected the test.
 
 I started working on OpenSynd in September. This part of the reveal brings together some changes to the way people get around the city. I went back to the same stretch of road with the previous build to see how much I could tell about a parked car before sending anyone over.
 

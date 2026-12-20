@@ -2,17 +2,17 @@
 layout: post
 title: Getting started with OpenSynd
 permalink: /getting-started/
-description: "Download OpenSynd 0.9.5 for Windows, point it at your Syndicate data, and start playing."
+description: "Download OpenSynd 0.9.6 for Windows, point it at your Syndicate data, and start playing."
 category_label: Setup guide
 date: 2026-12-13 10:00:00 +0100
 ---
-## Download OpenSynd 0.9.5
+## Download OpenSynd 0.9.6
 
-**Stage 7 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
+**Stage 8 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.
 
-- [Download OpenSynd 0.9.5 for Windows]({{ site.game_download }}).
+- [Download OpenSynd 0.9.6 for Windows]({{ site.game_download }}).
 - [Release notes and SHA256 checksums]({{ site.game_release }}).
-- [Browse the source code]({{ site.game_repository }}/tree/v0.9.5).
+- [Browse the source code]({{ site.game_repository }}/tree/v0.9.6).
 
 ## What you need
 
@@ -22,7 +22,7 @@ date: 2026-12-13 10:00:00 +0100
 
 ## Install and launch
 
-1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.5`.
+1. Extract the **whole ZIP** to a writable folder, for example `C:\Games\OpenSynd-0.9.6`.
 2. Open `freesynd.ini` in that folder with a text editor.
 3. Set `data_dir` to the full path of your own game's `SYNDICAT\DATA` directory, without quotation marks. For example:
 
@@ -47,7 +47,7 @@ The ZIP includes the executable, runtime libraries and engine assets. Original S
 
 Building is optional. It requires Visual Studio with Desktop development with C++, a Windows SDK, the CMake tools for Windows component, Python 3 on PATH, and an internet connection for the first dependency download.
 
-Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.5), open PowerShell in its directory, then run:
+Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.6), open PowerShell in its directory, then run:
 
 ```powershell
 .\build.ps1
@@ -60,12 +60,36 @@ Download or clone the [OpenSynd source]({{ site.game_repository }}/tree/v0.9.5),
 - The executable is `build/windows-x64-release/game/opensynd.exe`.
 - The source launcher keeps its default profile in `build/playtest-profiles/review/`, separate from the downloaded ZIP's portable profile.
 
+## Using the console
+
+- In a campaign mission, open the console with the key below Esc. Enter `help` or try `help debug.replay`.
+- [Open the full console reference (TXT)]({{ '/assets/opensynd-0.9.6-console.txt' | relative_url }}) or [browse it by topic](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#console-reference).
+- Use `debug.record` after something interesting happens. It includes the orders from the start of the mission. Enter `debug.record stop` to finish.
+- In the Windows ZIP, recordings are under `user/console/sessions/`. Each includes a campaign save. Check the contents before sharing a session.
+- [Watch a replay and learn how to inspect a mission]({{ '/devlog/a-second-look/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#controls).
+
+## Using the console
+
+- In a campaign mission, open the console with the key below Esc. Enter `help` or try `help debug.replay`.
+- [Open the full console reference (TXT)]({{ '/assets/opensynd-0.9.6-console.txt' | relative_url }}) or [browse it by topic](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#console-reference).
+- Use `debug.record` after something interesting happens. It includes the orders from the start of the mission. Enter `debug.record stop` to finish.
+- In the Windows ZIP, recordings are under `user/console/sessions/`. Each includes a campaign save. Check the contents before sharing a session.
+- [Watch a replay and learn how to inspect a mission]({{ '/devlog/a-second-look/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#controls).
+
+## Using the console
+
+- In a campaign mission, open the console with the key below Esc. Enter `help` or try `help debug.replay`.
+- [Open the full console reference (TXT)]({{ '/assets/opensynd-0.9.6-console.txt' | relative_url }}) or [browse it by topic](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#console-reference).
+- Use `debug.record` after something interesting happens. It includes the orders from the start of the mission. Enter `debug.record stop` to finish.
+- In the Windows ZIP, recordings are under `user/console/sessions/`. Each includes a campaign save. Check the contents before sharing a session.
+- [Watch a replay and learn how to inspect a mission]({{ '/devlog/a-second-look/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.6/README.md#controls).
+
 ## What has been checked
 
-- I ran the packaged Windows x64 game with Syndicate Plus data from GOG and checked boarding, driving and leaving a car in Central Europe.
-- Seven of eight automated suites passed. In the remaining suite, 84 of 85 cases passed.
-- **Known issue P126.** A calm gangster picks up a weapon but leaves it holstered. The failing test expects immediate selection. We plan to resolve this in Stage 8.
-- [Watch the city in motion]({{ '/devlog/whos-driving/' | relative_url }}) or [look up the controls](https://github.com/DrUiD-of-HaCra/OpenSynd/blob/v0.9.5/README.md#controls).
+- All 16 automated suites passed on Windows x64, including 122 kernel cases.
+- With Syndicate Plus data from GOG, a new five-minute recording in Iraq matched at all 4,485 steps in three runs, including one after restarting OpenSynd.
+- Older recordings can diverge. Start a new recording with 0.9.6 and use the same build and game data for playback.
+- The Stage 7 issue P126 is resolved. A calm gangster keeps a collected gun holstered until threatened.
 
 Full-campaign verification and American Revolt remain open. Linux and macOS have not been tested for this snapshot.
 
@@ -73,7 +97,7 @@ Full-campaign verification and American Revolt remain open. Linux and macOS have
 
 Use the [OpenSynd issue tracker]({{ site.game_repository }}/issues). Include:
 
-- The version or commit: **0.9.5** for this release.
+- The version or commit: **0.9.6** for this release.
 - Your Windows version and game-data edition.
 - What you did, what you expected and what happened.
 - A screenshot or relevant error message, if available.
