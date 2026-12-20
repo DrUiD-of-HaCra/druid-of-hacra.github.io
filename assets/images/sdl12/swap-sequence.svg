@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+<title>Six calls to SDL_GL_SwapBuffers</title>
+<desc>Wazp3D presents each colour immediately. QuarkTex NG shows the background first and then the preceding colour.</desc>
+<rect width="1280" height="800" fill="#121921"/>
+<g font-family="Arial, sans-serif" fill="#f3f1e9">
+<text x="64" y="77" font-size="25" letter-spacing="4" fill="#f4bb65">SDL12-RTG    /    r9    +    MINIGL</text>
+<text x="60" y="164" font-size="68" font-weight="700">Six swaps, one frame apart</text>
+<path d="M64 206H1216M64 664H1216" stroke="#54606b" stroke-width="2"/>
+<g font-size="24" fill="#b9c9d6" text-anchor="middle"><text x="431" y="260">01</text><text x="573" y="260">02</text><text x="715" y="260">03</text><text x="857" y="260">04</text><text x="999" y="260">05</text><text x="1141" y="260">06</text></g>
+<text x="64" y="345" font-size="36" font-weight="bold">Requested</text>
+<rect x="368" y="282" width="126" height="100" rx="8" fill="#ff7365"/><text x="431" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="510" y="282" width="126" height="100" rx="8" fill="#66d5a2"/><text x="573" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<rect x="652" y="282" width="126" height="100" rx="8" fill="#74abff"/><text x="715" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">B</text>
+<rect x="794" y="282" width="126" height="100" rx="8" fill="#ff7365"/><text x="857" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="936" y="282" width="126" height="100" rx="8" fill="#66d5a2"/><text x="999" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<rect x="1078" y="282" width="126" height="100" rx="8" fill="#74abff"/><text x="1141" y="348" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">B</text>
+<text x="64" y="469" font-size="36" font-weight="bold">Wazp3D</text>
+<rect x="368" y="406" width="126" height="100" rx="8" fill="#ff7365"/><text x="431" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="510" y="406" width="126" height="100" rx="8" fill="#66d5a2"/><text x="573" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<rect x="652" y="406" width="126" height="100" rx="8" fill="#74abff"/><text x="715" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">B</text>
+<rect x="794" y="406" width="126" height="100" rx="8" fill="#ff7365"/><text x="857" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="936" y="406" width="126" height="100" rx="8" fill="#66d5a2"/><text x="999" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<rect x="1078" y="406" width="126" height="100" rx="8" fill="#74abff"/><text x="1141" y="472" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">B</text>
+<text x="64" y="593" font-size="36" font-weight="bold">QuarkTex NG</text>
+<rect x="368" y="530" width="126" height="100" rx="8" fill="#a0aab4"/><text x="431" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">–</text>
+<rect x="510" y="530" width="126" height="100" rx="8" fill="#ff7365"/><text x="573" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="652" y="530" width="126" height="100" rx="8" fill="#66d5a2"/><text x="715" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<rect x="794" y="530" width="126" height="100" rx="8" fill="#74abff"/><text x="857" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">B</text>
+<rect x="936" y="530" width="126" height="100" rx="8" fill="#ff7365"/><text x="999" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">R</text>
+<rect x="1078" y="530" width="126" height="100" rx="8" fill="#66d5a2"/><text x="1141" y="596" text-anchor="middle" fill="#121921" font-weight="bold" font-size="46">G</text>
+<text x="64" y="719" font-size="28">Centre pixel in the Amiga window, 60 ms after each swap</text>
+<text x="64" y="765" font-size="24" fill="#b9c9d6">WinUAE 6.0.2   /   320 × 200   /   QuarkTex NG 1.2 beta 2   /   – = window background</text></g></svg>

@@ -9,10 +9,10 @@ description: "Porting games to classic Amigas with RTG graphics. My notes on Dru
     <div><p class="folio-label">Classic Amiga · 68k</p><h1>SDL12-RTG</h1>
       <p class="folio-lead">I’m working on SDL 1.2 for AmigaOS 3.x so I can bring more games to the classic Amiga. I use DruidFire to measure what happens between drawing a frame and seeing it on screen.</p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/tree/rtg-dev">SDL12-RTG source</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">DruidFire</a>
-      <p>SDL 1.2.14 r8 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
-      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-r8">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r8">Shared library and SDK</a>
+      <p>SDL 1.2.14 r9 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-r9">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r9">Shared library and SDK</a>
     </div>
-    <figure class="study"><img src="{{ '/assets/images/sdl12/page-flip.svg' | relative_url }}" width="1280" height="800" alt="A hardware blit wins at 320 by 200 and a page flip wins at 640 by 480."><figcaption>Presentation times for two fullscreen modes in SDL12-RTG r8.</figcaption></figure>
+    <figure class="study"><img src="{{ '/assets/images/sdl12/swap-sequence.svg' | relative_url }}" width="1280" height="800" alt="Six requested colours appear immediately with Wazp3D and one swap later with QuarkTex NG."><figcaption>SDL12-RTG r9 adds optional MiniGL. The RGB test checks which frame reaches the window.</figcaption></figure>
   </header>
   <section class="folio-section"><h2>Development notes</h2>
     <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/sdl12-rtg-' %}
