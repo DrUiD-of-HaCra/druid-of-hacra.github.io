@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Two texture slots, twenty checks</title>
+  <desc id="desc">The coloured stripes represent the 320 by 200 overlay. Letters identify the texture slots. White targets show where each tile is sampled.</desc>
+  <defs>
+    <pattern id="grid" width="800" height="160" patternUnits="userSpaceOnUse">
+      <path d="M0 0H800 M160 0V160 M320 0V160 M480 0V160 M640 0V160" stroke="#111a30" stroke-width="5"/>
+      <g fill="#fff" stroke="#111a30" stroke-width="5"><circle cx="80" cy="10" r="8"/><circle cx="240" cy="10" r="8"/><circle cx="400" cy="10" r="8"/><circle cx="560" cy="10" r="8"/><circle cx="720" cy="10" r="8"/></g>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="#121c32"/>
+  <g font-family="Arial,sans-serif" fill="#fcfaf1">
+    <text x="74" y="95" font-size="61" font-weight="700">Two textures, twenty tiles</text>
+    <text x="78" y="154" font-size="35" fill="#b7cde3">SDL_OPENGLBLIT   /   320 × 200</text>
+    <g transform="translate(78 215)">
+      <rect width="160" height="500" fill="#fd6963"/><rect x="160" width="160" height="500" fill="#57dbaa"/><rect x="320" width="160" height="500" fill="#6ba6ff"/><rect x="480" width="160" height="500" fill="#ffda60"/><rect x="640" width="160" height="500" fill="#ef89de"/>
+      <rect width="800" height="500" fill="url(#grid)"/>
+      <g text-anchor="middle" fill="#142039" font-size="62" font-weight="700">
+        <text x="80 240 400 560 720" y="105">ABABA</text>
+        <text x="80 240 400 560 720" y="265">BABAB</text>
+        <text x="80 240 400 560 720" y="425">ABABA</text>
+      </g>
+    </g>
+    <g font-size="35" font-weight="700">
+      <text x="940" y="270">64 × 64 px</text>
+      <text x="940" y="319" fill="#b7cde3" font-weight="400">Full tile</text>
+      <circle cx="950" cy="431" r="9" fill="#fff"/>
+      <text x="980" y="442">Sample</text>
+      <text x="940" y="619">64 × 8 px</text>
+      <text x="940" y="668" fill="#b7cde3" font-weight="400">Last row</text>
+      <path d="M895 705H1160" stroke="#b7cde3" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
