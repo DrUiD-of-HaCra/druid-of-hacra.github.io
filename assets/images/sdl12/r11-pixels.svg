@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title description">
+<title id="title">Two pixels over black</title>
+<desc id="description">At alpha 127 the first pixel darkens. At alpha 255 the second pixel stays the same.</desc>
+<rect width="1280" height="800" fill="#efe9d9"/>
+<g font-family="monospace" fill="#091a2b">
+<text x="66" y="83" font-size="32" font-weight="bold">SDL 1.2.15   /   RTG</text>
+<text x="1214" y="83" text-anchor="end" font-size="32">02 × 01 px</text>
+<path d="M66 116H1214" stroke="#091a2b" stroke-width="3"/>
+<g font-size="32">
+<text x="66" y="258">Source</text>
+<text x="66" y="568">RPort</text>
+<text x="66" y="612" font-size="25">over black</text>
+</g>
+<g text-anchor="middle" font-size="39" font-weight="bold">
+<rect x="310" y="164" width="442" height="211" fill="#123456"/>
+<rect x="772" y="164" width="442" height="211" fill="#abcdef"/>
+<rect x="310" y="476" width="442" height="211" fill="#091a2b"/>
+<rect x="772" y="476" width="442" height="211" fill="#abcdef"/>
+<text x="531" y="283" fill="#fff">18  52  86</text>
+<text x="993" y="283">171  205  239</text>
+<text x="531" y="595" fill="#fff">9  26  43</text>
+<text x="993" y="595">171  205  239</text>
+<g font-size="30"><text x="531" y="435">↓ alpha 127</text><text x="993" y="435">↓ alpha 255</text></g>
+</g>
+<text x="66" y="757" font-size="25">SDL_DisplayFormatAlpha  /  BGRX  /  ReadPixelArray</text>
+</g>
+</svg>

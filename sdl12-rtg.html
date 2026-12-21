@@ -9,10 +9,10 @@ description: "Porting games to classic Amigas with RTG graphics. My notes on Dru
     <div><p class="folio-label">Classic Amiga · 68k</p><h1>SDL12-RTG</h1>
       <p class="folio-lead">I’m working on SDL 1.2 for AmigaOS 3.x so I can bring more games to the classic Amiga. I use DruidFire to measure what happens between drawing a frame and seeing it on screen.</p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/tree/rtg-dev">SDL12-RTG source</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">DruidFire</a>
-      <p>SDL 1.2.14 r10 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
-      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-r10">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r10">Shared library and SDK</a>
+      <p>SDL 1.2.15 r11 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics</p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-r11">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-shared-r11">Shared library and SDK</a>
     </div>
-    <figure class="study"><img src="{{ '/assets/images/sdl12/overlay-tiles.svg' | relative_url }}" width="1280" height="800" alt="Five colour bands with twenty pixel samples across alternating texture slots."><figcaption>SDL12-RTG r10 draws an SDL surface over a MiniGL scene. The test checks one pixel in each tile.</figcaption></figure>
+    <figure class="study"><img src="{{ '/assets/images/sdl12/r11-pixels.svg' | relative_url }}" width="1280" height="800" alt="Two blue pixels before and after blending over black."><figcaption>SDL 1.2.15 on Amiga RTG. The migration test reads both pixels back from the window after blending.</figcaption></figure>
   </header>
   <section class="folio-section"><h2>Development notes</h2>
     <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/sdl12-rtg-' %}
