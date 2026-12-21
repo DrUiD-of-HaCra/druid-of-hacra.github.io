@@ -8,11 +8,11 @@ image: /assets/images/roller/start.png
 <div class="folio shell">
   <header class="folio-intro">
     <div>
-      <p class="folio-label">Classic Amiga · 68k · Demo RC1-Guard12</p>
+      <p class="folio-label">Classic Amiga · 68k · Demo RC2</p>
       <h1>ROLLER for Amiga</h1>
       <p class="folio-lead">I wanted to know how much of <i>Fatal Racing</i> I could fit into a frame on a classic Amiga. I started with one track. Then I put sixteen cars on it.</p>
-      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc1-guard12">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-track-five/' | relative_url }}">Read the first test notes</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
-      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.x, a 68060 with an FPU and RTG graphics. The renderer draws in 256 colours. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
+      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc2">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-rc2/' | relative_url }}">Read the RC2 test notes</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
+      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.x, a 68060 with an FPU and RTG graphics. RC2 offers a 256-colour software renderer and experimental OpenGL via MiniGL 29.1 or later. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
     </div>
     <figure class="study">
       <img src="{{ '/assets/images/roller/start.png' | relative_url }}" width="320" height="200" alt="Five cars on the starting grid with the road bending left past the grandstand.">
@@ -24,12 +24,12 @@ image: /assets/images/roller/start.png
     <div class="prose">
       <p>Race on track 5 with 5, 8 or 16 cars. You’ll need AmigaOS 3.x, a 68060 with an FPU, RTG graphics and AHI unit 0 for stereo sound.</p>
       <ol>
-        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc1-guard12/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc1-guard12/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
+        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc2/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc2/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
         <li>From the <code>ROLLER-Demo</code> folder, run <code>python build/demo/install.py --download --out FatalDemo</code>. This fetches and verifies the US <i>Whiplash</i> demo separately. If you have the original ZIP, replace <code>--download</code> with <code>--source whipdemo.zip</code>.</li>
-        <li>Copy the new <code>FatalDemo</code> folder to a writable Amiga volume. Install <a href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.14-shared-r6">SDL12RTG.library 1.7</a> in <code>LIBS:</code>. Version 1.6 also works.</li>
-        <li>In AmigaShell, enter <code>FatalDemo</code> and run <code>Execute Start</code>. Press F10 to choose a graphics mode, Enter to race and the arrow keys to drive.</li>
+        <li>Copy the new <code>FatalDemo</code> folder to a writable Amiga volume. Back up any older library, quit SDL programs and install the included <code>Libs/SDL12RTG.library</code> version 1.10 in <code>LIBS:</code>. Reboot to clear older resident versions.</li>
+        <li>Choose ROLLER Auto, ROLLER Software or ROLLER OpenGL on Workbench. Alternatively, in AmigaShell enter <code>FatalDemo</code> and run <code>Execute Start</code>. Press F10 to choose a graphics mode, Enter to race and the arrow keys to drive.</li>
       </ol>
-      <p>Upgrading the demo? Back up any custom launcher. Replace both <code>Start</code> and <code>Track5Cars</code> from <code>build/demo</code>. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
+      <p>Upgrading from RC1? Use a fresh directory so the importer can generate the mipmaps. Keep the .info files. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
     </div>
   </section>
   <section class="folio-section">
@@ -45,7 +45,8 @@ image: /assets/images/roller/start.png
     <div class="prose">
       <p>I used a local build with my retail PC data for the screenshots marked Full. It lets me test 24 tracks and three cups. The public release is the single-track demo.</p>
       <p>I’m aiming for a playable <strong>10–15 fps on a 100 MHz 68060</strong> and <strong>25–30 fps on a Vampire V4</strong>. I still need to try both machines and see how the car feels to drive when the grid is full.</p>
-      <p>On the 100 MHz 68060 profile in WinUAE with SDL r6 and JIT off, the 16-car start averaged 7.26 fps in FULL, 9.42 fps in DOUBLE and 15.80 fps in SPRINT. Three longer SPRINT runs with the window in the foreground gave me 23.12 to 24.85 fps. <a class="folio-link" href="{{ '/devlog/roller-amiga-frame-times/' | relative_url }}#compare-modes">Compare the same two views in all three modes</a>.</p>
+      <p>At the 16-car start in <strong>RC2 Demo</strong>, the software renderer averaged <strong>8.25 fps in FULL, 10.23 in DOUBLE and 15.79 in SPRINT</strong> on the 100 MHz 68060 profile in WinUAE at 320 × 200 with JIT off. FULL is still below my 10 fps target. <a class="folio-link" href="{{ '/devlog/roller-amiga-rc2/' | relative_url }}#how-fast-is-the-16-car-start-now">See the RC2 measurements and frame times</a>.</p>
+      <p>The original RC1 stereo test gave me 7.26, 9.42 and 15.80 fps with WinUAE in the foreground. I repeated RC1 alongside RC2 with the window in the background and got 6.52, 8.17 and 14.01 fps. Each figure covers 90 timed frames. The longer RC1 SPRINT runs reached 23.12 to 24.85 fps over 1,000 frames, including faster sections after the start. <a class="folio-link" href="{{ '/devlog/roller-amiga-frame-times/' | relative_url }}#compare-modes">Compare the same two views in all three modes</a>.</p>
       <p>For the PiStorm profiles I switched to full detail and enabled JIT. The PiStorm 3 profile averaged <strong>19.8 fps</strong> and the PiStorm 4B profile averaged <strong>106.2 fps</strong>. I’ve put the frame times and the limits of that comparison in <a class="folio-link" href="{{ '/devlog/roller-amiga-frame-times/' | relative_url }}">the test notes</a>.</p>
       <p>This is an independent fan project. The original game data belongs to its rights holders. The demo importer runs on the PC. Keep the converted game data private.</p>
     </div>
