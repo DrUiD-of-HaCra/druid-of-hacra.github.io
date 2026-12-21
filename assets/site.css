@@ -1466,3 +1466,64 @@ img[src*="/images/roller/"] {
 .z-test ~ table :is(th, td):nth-child(n+2) {
     text-align: right;
 }
+
+.article-cover img[src$="/western-europe/team.png"] {
+    max-height: none;
+}
+
+/* Keep the playfield centred when switching between DOS and OpenSynd. */
+.western-europe {
+    min-width: 0;
+    margin: 2rem 0;
+    padding: 0;
+    border: 0;
+}
+
+.western-europe legend {
+    padding: 0 0 .6rem;
+    color: var(--muted);
+    font: .9rem/1.5 "Courier New", monospace;
+}
+
+.western-europe input {
+    position: absolute;
+    opacity: 0;
+}
+
+.western-europe label {
+    display: inline-block;
+    padding: .5rem .65rem;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    font-size: .95rem;
+}
+
+.western-europe input:checked + label {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+.western-europe input:focus-visible + label {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+.western-europe figure {
+    display: none;
+    margin: 0;
+}
+
+.western-europe #original:checked ~ figure:nth-of-type(1),
+.western-europe #noon:checked ~ figure:nth-of-type(2),
+.western-europe #midnight:checked ~ figure:nth-of-type(3) {
+    display: block;
+}
+
+.western-europe figure img {
+    display: block;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #000;
+    margin: .75rem 0;
+}
