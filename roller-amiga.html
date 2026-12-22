@@ -3,33 +3,33 @@ layout: default
 title: ROLLER for Amiga
 permalink: /roller-amiga/
 description: "Getting Fatal Racing running on a classic Amiga with a 68060, RTG and SDL 1.2. Download the track 5 demo by DrUiD / HaCra."
-image: /assets/images/roller/start.png
+image: /assets/images/roller/rc13-menu.png
 ---
 <div class="folio shell">
   <header class="folio-intro">
     <div>
-      <p class="folio-label">Classic Amiga · 68k · Demo RC2</p>
+      <p class="folio-label">Classic Amiga · 68k · Demo RC13</p>
       <h1>ROLLER for Amiga</h1>
       <p class="folio-lead">I wanted to know how much of <i>Fatal Racing</i> I could fit into a frame on a classic Amiga. I started with one track. Then I put sixteen cars on it.</p>
-      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc2">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-rc2/' | relative_url }}">Read the RC2 test notes</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
-      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.x, a 68060 with an FPU and RTG graphics. RC2 offers a 256-colour software renderer and experimental OpenGL via MiniGL 29.1 or later. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
+      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc13">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-rc13/' | relative_url }}">How the menus changed in RC13</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
+      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.x, a 68060 with an FPU and RTG graphics. RC13 offers a 256-colour software renderer and experimental OpenGL via MiniGL 29.1 or later. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
     </div>
     <figure class="study">
-      <img src="{{ '/assets/images/roller/start.png' | relative_url }}" width="320" height="200" alt="Five cars on the starting grid with the road bending left past the grandstand.">
-      <figcaption><em>Track 5</em><span>RC1 Full · Local test · WinUAE · 320 × 200</span></figcaption>
+      <img src="{{ '/assets/images/roller/rc13-menu.png' | relative_url }}" width="640" height="400" alt="Track five selected in the RC13 main menu.">
+      <figcaption><em>Track 5</em><span>RC13 Demo · WinUAE · 640 × 400</span></figcaption>
     </figure>
   </header>
   <section class="folio-section">
     <h2>Play the demo</h2>
     <div class="prose">
-      <p>Race on track 5 with 5, 8 or 16 cars. You’ll need AmigaOS 3.x, a 68060 with an FPU, RTG graphics and AHI unit 0 for stereo sound.</p>
+      <p>Race on track 5 with 2, 5, 8 or 16 cars. You’ll need AmigaOS 3.x, a 68060 with an FPU, RTG graphics and AHI unit 0 for stereo sound.</p>
       <ol>
-        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc2/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc2/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
+        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc13/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc13/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
         <li>From the <code>ROLLER-Demo</code> folder, run <code>python build/demo/install.py --download --out FatalDemo</code>. This fetches and verifies the US <i>Whiplash</i> demo separately. If you have the original ZIP, replace <code>--download</code> with <code>--source whipdemo.zip</code>.</li>
-        <li>Copy the new <code>FatalDemo</code> folder to a writable Amiga volume. Back up any older library, quit SDL programs and install the included <code>Libs/SDL12RTG.library</code> version 1.10 in <code>LIBS:</code>. Reboot to clear older resident versions.</li>
-        <li>Choose ROLLER Auto, ROLLER Software or ROLLER OpenGL on Workbench. Alternatively, in AmigaShell enter <code>FatalDemo</code> and run <code>Execute Start</code>. Press F10 to choose a graphics mode, Enter to race and the arrow keys to drive.</li>
+        <li>Copy the new <code>FatalDemo</code> folder to a writable Amiga volume. Back up any older library, quit SDL programs and install the included <code>Libs/SDL12RTG.library</code> version 1.12 in <code>LIBS:</code>. Reboot to clear older resident versions.</li>
+        <li>Choose ROLLER Auto, ROLLER Software or ROLLER OpenGL on Workbench. Alternatively, in AmigaShell enter <code>FatalDemo</code> and run <code>Execute Start</code>. Press Space on the main menu to race. Drive with the arrow keys and press Esc to pause. G opens Graphical Detail and S opens Amiga Settings.</li>
       </ol>
-      <p>Upgrading from RC1? Use a fresh directory so the importer can generate the mipmaps. Keep the .info files. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
+      <p>Upgrading to RC13? Import into a new directory to generate the menu graphics, results screens and mipmaps. Keep the .info files. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
     </div>
   </section>
   <section class="folio-section">
