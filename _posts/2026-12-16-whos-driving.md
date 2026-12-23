@@ -1,5 +1,7 @@
 ---
 title: "Who’s driving?"
+seo_title: "Cars, traffic and pedestrian AI in OpenSynd"
+seo_description: "See how OpenSynd handles drivers, passengers and pedestrians in Syndicate. Watch four agents board a car in the rain and a crowd react to a shot."
 permalink: /devlog/whos-driving/
 date: 2026-12-16 12:00:00 +0100
 updated: 2026-12-20

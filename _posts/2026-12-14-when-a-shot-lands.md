@@ -1,5 +1,6 @@
 ---
 title: "When a shot lands"
+seo_title: "Syndicate missions, agent equipment and combat in OpenSynd"
 date: 2026-12-14 00:01:00 +0100
 permalink: /devlog/when-a-shot-lands/
 category_label: Stage 5 · Released

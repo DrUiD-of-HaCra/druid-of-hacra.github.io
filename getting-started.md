@@ -1,11 +1,15 @@
 ---
 layout: post
 title: Getting started with OpenSynd
+seo_title: "How to play Syndicate on Windows 10 and 11 with OpenSynd"
+seo_description: "Set up OpenSynd with your original Syndicate data or GOG Syndicate Plus. Find the DATA folder, configure freesynd.ini and keep your campaign saves."
 permalink: /getting-started/
 description: "Download OpenSynd 0.9.6 for Windows, point it at your Syndicate data, and start playing."
 category_label: Setup guide
 date: 2026-12-13 10:00:00 +0100
 ---
+New to the project? See [what changed since FreeSynd 0.9]({{ '/devlog/from-freesynd-to-opensynd/' | relative_url }}) or check the [OpenSynd FAQ]({{ '/opensynd/' | relative_url }}#faq).
+
 ## Download OpenSynd 0.9.6
 
 **Stage 8 is now available as a Windows x64 ZIP and public source code.** It is an early development release for testing.

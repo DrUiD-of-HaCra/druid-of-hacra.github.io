@@ -707,6 +707,33 @@ figcaption {
     font-size:clamp(2.5rem,3.8vw,3.5rem);
 }
 
+.opensynd-faq .button {
+    margin-top:1.5rem;
+}
+
+.opensynd-faq .prose {
+    width:100%;
+    min-width:0;
+}
+
+.opensynd-faq details {
+    border-bottom:1px solid var(--line);
+}
+
+.opensynd-faq summary {
+    padding-block:1rem;
+    color:var(--text);
+    font-weight:600;
+    cursor:pointer;
+    line-height:1.5;
+}
+
+.opensynd-faq summary::marker,
+.opensynd-faq summary:hover,
+.opensynd-faq details[open] summary {
+    color:var(--accent);
+}
+
 .status-section {
     border-block:1px solid var(--line);
     padding-block:3rem;

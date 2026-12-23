@@ -1,5 +1,7 @@
 ---
 title: "The same street after dark"
+seo_title: "Dynamic lighting in Syndicate with OpenSynd"
+seo_description: "Compare the same street in Far East at noon, dusk and midnight. See how windows, streetlights and a pistol shot light up OpenSynd 0.9.4."
 date: 2026-12-15 00:01:00 +0100
 permalink: /devlog/the-same-street-after-dark/
 category_label: Stage 6 · Released

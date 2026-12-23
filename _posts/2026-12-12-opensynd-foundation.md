@@ -1,5 +1,6 @@
 ---
 title: "OpenSynd starts with a working foundation"
+seo_title: "Building OpenSynd on FreeSynd 0.9 with GOG Syndicate Plus"
 date: 2026-12-12 09:00:00 +0100
 category_label: Stage 2 · Published
 description: "The FreeSynd baseline, the OpenSynd name, a Windows build, and startup and audio with GOG data."

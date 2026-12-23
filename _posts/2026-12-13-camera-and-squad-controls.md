@@ -1,5 +1,6 @@
 ---
 title: "Keeping the squad in view"
+seo_title: "Camera zoom, pause and squad controls in OpenSynd"
 date: 2026-12-13 00:01:00 +0100
 permalink: /devlog/camera-and-squad-controls/
 category_label: Stage 4 · Released

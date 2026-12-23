@@ -1,5 +1,6 @@
 ---
 title: "A long-held idea, finally taking shape"
+seo_title: "How the lights in Syndicate Wars inspired OpenSynd"
 date: 2026-12-12 08:00:00 +0100
 category_label: The beginning
 description: "A magazine preview, a fascination with light, and the reason I started OpenSynd."

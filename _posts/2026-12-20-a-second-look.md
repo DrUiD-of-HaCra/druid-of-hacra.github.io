@@ -1,5 +1,6 @@
 ---
 title: "A second look"
+seo_title: "How to record and replay a Syndicate mission in OpenSynd"
 permalink: /devlog/a-second-look/
 date: 2026-12-20 20:20:00 +0100
 category_label: Stage 8 · Released

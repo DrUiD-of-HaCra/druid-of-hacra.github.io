@@ -1,5 +1,6 @@
 ---
 title: "What’s different from the original Syndicate?"
+seo_title: "Syndicate on DOS and OpenSynd compared in Western Europe"
 permalink: /devlog/whats-different-from-syndicate/
 date: 2026-12-21 11:38:00 +0100
 category_label: OpenSynd · Field notes
@@ -38,7 +39,7 @@ I ran the DOS game from *Syndicate Plus* on GOG, then loaded Western Europe in t
 
 The DOS camera shows more of the entrance to the camp. The two OpenSynd shots line up exactly. At midnight you can see where the agents’ light falls off. Walk one of them away from the others and you can take that light with you.
 
-OpenSynd grew out of FreeSynd 0.9. I’m comparing the current build with the DOS game here. Some of what you’ll recognise came through FreeSynd, and some of the differences are choices I made about how I want to play today.
+OpenSynd grew out of FreeSynd 0.9. I’m comparing the current build with the DOS game here. For a closer look at what I inherited from the FreeSynd team, see [From FreeSynd to OpenSynd]({{ '/devlog/from-freesynd-to-opensynd/' | relative_url }}).
 
 ## Where did the fourth agent go?
 

@@ -1,8 +1,9 @@
 ---
 layout: default
 title: OpenSynd
+seo_title: "OpenSynd – Open-source Syndicate engine for Windows"
 permalink: /opensynd/
-description: "Download OpenSynd for Windows from itch.io or GitHub. A continuation of FreeSynd for the original Syndicate, developed by DrUiD / HaCra."
+description: "Play the original Syndicate on Windows with dynamic lighting, weather and squad controls. OpenSynd builds on FreeSynd 0.9 and requires your own game data."
 image: /assets/images/opensynd-vhs.png
 ---
 <section class="page-hero shell opensynd-hero">
@@ -17,13 +18,24 @@ image: /assets/images/opensynd-vhs.png
     <p class="download-note">Same game, different first launch. The itch.io edition opens in fullscreen with the intro. The GitHub ZIP starts in a window.</p>
     <div class="hero-actions">
       <a class="text-link underlined" href="{{ '/getting-started/' | relative_url }}">Getting started</a>
+      <a class="text-link underlined" href="#faq">FAQ</a>
       <a class="text-link underlined" href="{{ site.game_repository }}">Browse the source</a>
     </div>
   </div>
   <a href="{{ site.game_itch }}"><img src="{{ page.image | relative_url }}" width="1260" height="1000" alt="OpenSynd on itch.io. An agent in dark glasses and a low vehicle beneath an elevated railway."></a>
 </section>
 <figure class="wide-figure shell"><img src="{{ '/assets/images/stage8/on-the-move.png' | relative_url }}" alt="Agents crossing a square in Iraq with the route overlay in OpenSynd 0.9.6 with original Syndicate data from GOG." width="640" height="400"><figcaption>OpenSynd V0.9.6 · Stage 8 · Original Syndicate data from GOG Syndicate Plus.</figcaption></figure>
-<section class="split-section shell"><div><p class="eyebrow">The idea</p><h2>Keep its character.<br>Explore its potential.</h2></div><div class="prose"><p>OpenSynd is a free, open-source continuation of FreeSynd 0.9, developed by DrUiD / HaCra. The focus is the existing 2D game: making it more comfortable and immersive while keeping its identity.</p><p>The campaign clock now changes the light on the streets. As evening falls, lamps, windows and the agents themselves illuminate the city. Isometric 3D is a longer-term ambition.</p></div></section>
+<section class="split-section shell">
+  <div><p class="eyebrow">The idea</p><h2>Keep its character.<br>Explore its potential.</h2></div>
+  <div class="prose">
+    <p>OpenSynd is a free, open-source continuation of FreeSynd 0.9, developed by DrUiD / HaCra. I wanted to keep the original isometric streets and make it easier to follow four agents through them.</p>
+    <p>The campaign clock now changes the light on the streets. As evening falls, lamps, windows and the agents themselves illuminate the city. Isometric 3D is a longer-term ambition.</p>
+    <ul>
+      <li><a href="{{ '/devlog/whats-different-from-syndicate/' | relative_url }}">Compare the first mission in DOS Syndicate and OpenSynd</a></li>
+      <li><a href="{{ '/devlog/from-freesynd-to-opensynd/' | relative_url }}">See what changed since FreeSynd 0.9</a></li>
+    </ul>
+  </div>
+</section>
 <section class="status-section shell"><div class="section-heading"><div><p class="eyebrow">Where things stand</p><h2>Built in stages</h2></div></div><div class="status-grid"><article><span class="status-tag">Earlier milestone</span><h3>Stage 2 · The foundation</h3><ul><li>OpenSynd identity and Windows x64 build.</li><li>Build and launch scripts.</li><li>VOC audio loading fixes.</li><li>Startup and audio checked with GOG game data.</li></ul><a class="text-link underlined" href="{{ site.game_repository }}/tree/stages/02-opensynd">View stage 2</a></article><article><span class="status-tag">Available · 0.9.1</span><h3>Stage 3 · Campaign & settings</h3><ul><li>New Game and Continue Game.</li><li>Campaign checkpoints and three autosave slots.</li><li>Return from preparation to the world map.</li><li>Integer / scale-to-fit display modes and live APPLY.</li></ul><a class="text-link underlined" href="{{ '/devlog/campaign-and-settings-preview/' | relative_url }}">Read the release story</a></article><article><span class="status-tag">Available · 0.9.2</span><h3>Stage 4 · Camera &amp; squad controls</h3><ul><li>Zoom around the pointer and center on the squad.</li><li>Pause, box-select agents and resume to give orders.</li><li>Place the formation precisely from the minimap.</li></ul><a class="text-link underlined" href="{{ '/devlog/camera-and-squad-controls/' | relative_url }}">See both clips and the controls</a></article><article><span class="status-tag">Available · 0.9.3</span><h3>Stage 5 · Missions, equipment and combat</h3><ul><li>Mission scripts, protection and evacuation objectives.</li><li>Squad IPA, Chest implants and friendly fire.</li><li>Projectile flight and firing-cycle feedback.</li></ul><a class="text-link underlined" href="{{ '/devlog/when-a-shot-lands/' | relative_url }}">Watch the Far East comparison</a></article>
 <article>
   <span class="status-tag">Available · 0.9.4</span>
@@ -58,5 +70,41 @@ image: /assets/images/opensynd-vhs.png
   <a class="text-link underlined" href="{{ '/devlog/a-second-look/' | relative_url }}">Watch a replay</a> ·
   <a class="text-link underlined" href="{{ '/assets/opensynd-0.9.6-console.txt' | relative_url }}">Console reference (TXT)</a>
 </article></div><p class="status-footnote">Stage 8 is available as source and a Windows x64 ZIP. This is an early development release for testing. <a href="{{ site.game_release }}">Release notes, downloads & checksums</a>.</p></section>
-<section class="split-section shell"><div><p class="eyebrow">Bring your own game</p><h2>Your copy of Syndicate.<br>A new engine.</h2></div><div class="prose"><p>OpenSynd needs your own original Syndicate game data. The GOG edition of <strong>Syndicate Plus</strong> is supported as a source of the base game’s data.</p><ul><li>Use the <code>SYNDICAT/DATA</code> folder from your installation.</li><li>Original game assets are not included in the repository or download.</li><li>Startup and audio have been checked. The full campaign and American Revolt have not been fully verified.</li></ul><a class="button secondary" href="{{ '/getting-started/' | relative_url }}">Setup & requirements</a></div></section>
+<section class="split-section shell opensynd-faq" id="faq" aria-labelledby="faq-title">
+  <div>
+    <p class="eyebrow">Before you play</p>
+    <h2 id="faq-title">OpenSynd FAQ</h2>
+    <a class="button secondary" href="{{ '/getting-started/' | relative_url }}">Setup &amp; requirements</a>
+  </div>
+  <div class="prose">
+    <details open>
+      <summary>Do I need the original Syndicate?</summary>
+      <p>Yes. OpenSynd provides the engine. The maps, graphics and sounds come from your own copy of <em>Syndicate</em>. The download contains no original game assets.</p>
+    </details>
+    <details>
+      <summary>Can I use Syndicate Plus from GOG?</summary>
+      <p>Yes. Point <code>data_dir</code> in <code>freesynd.ini</code> at the base game’s <code>SYNDICAT/DATA</code> folder. The <a href="{{ '/getting-started/' | relative_url }}">Windows setup guide</a> includes an example path.</p>
+    </details>
+    <details>
+      <summary>Does OpenSynd run on Windows 11?</summary>
+      <p>The Windows build targets 64-bit Windows 10 and 11. Extract the whole ZIP, set the path to your game data and run <code>Start-OpenSynd.cmd</code>. You can play without DOSBox.</p>
+    </details>
+    <details>
+      <summary>What is OpenSynd?</summary>
+      <p>It’s a free, independent fan project that runs the original isometric game with new controls, lighting and weather. <a href="{{ '/devlog/whats-different-from-syndicate/' | relative_url }}">Compare the first mission</a> with the DOS version.</p>
+    </details>
+    <details>
+      <summary>How is OpenSynd related to FreeSynd?</summary>
+      <p>OpenSynd is a fork of <a href="{{ site.game_repository }}/tree/upstream/freesynd-0.9">FreeSynd 0.9</a>. It builds on the FreeSynd team’s engine and continues under the GPL. You can install OpenSynd without installing FreeSynd separately.</p>
+    </details>
+    <details>
+      <summary>What changed since FreeSynd 0.9?</summary>
+      <p>You can zoom into a street, select agents with a box, inspect the seats in a car and replay a mission from another angle. <a href="{{ '/devlog/from-freesynd-to-opensynd/' | relative_url }}">Compare what happens when a passenger gets out</a> in the two versions.</p>
+    </details>
+    <details>
+      <summary>Can I play American Revolt?</summary>
+      <p>I’ve checked startup and audio with the base game from GOG and tested individual missions. I haven’t verified the entire campaign or the <em>American Revolt</em> expansion. Treat <em>American Revolt</em> support as unconfirmed.</p>
+    </details>
+  </div>
+</section>
 <section class="credits-note shell"><h2>Built on shared work</h2><p>FreeSynd and its contributors made this continuation possible. Their credits and copyright notices are preserved. OpenSynd retains FreeSynd’s GPL license; see <a href="{{ site.game_repository }}/blob/main/COPYING">COPYING</a> and <a href="{{ site.game_repository }}/blob/main/AUTHORS">AUTHORS</a>. This is an independent fan project.</p></section>
