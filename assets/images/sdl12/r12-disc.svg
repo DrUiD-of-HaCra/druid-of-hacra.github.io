@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="name">
+<title id="name">SDL CD Audio, mixed disc and playback counter</title>
+<defs>
+<linearGradient id="disc" x2="100%" y2="100%">
+<stop stop-color="#93b9bd"/><stop offset=".25" stop-color="#f8f6df"/><stop offset=".4" stop-color="#b3dcdc"/><stop offset=".51" stop-color="#ffe2aa"/><stop offset=".65" stop-color="#d5c9e6"/><stop offset="1" stop-color="#c1dfd6"/>
+</linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#264253" stroke-width="1" fill="none"/></pattern>
+</defs>
+<rect width="1280" height="800" fill="#102535"/>
+<rect width="1280" height="800" fill="url(#grid)"/>
+<g font-family="monospace" fill="#f3eedf">
+<text x="64" y="81" font-size="32" font-weight="bold">SDL12-RTG   /   CD AUDIO</text>
+<text x="1216" y="81" font-size="32" text-anchor="end">AMIGA 68K   ·   R12</text>
+<path d="M64 116H1216M64 682H1216" stroke="#65818b" stroke-width="2"/>
+<g transform="translate(326 396)">
+<circle r="245" fill="url(#disc)" stroke="#eff7eb" stroke-width="4"/>
+<g fill="none" stroke="#152b38" stroke-width="2" opacity=".42"><circle r="80"/><circle r="85"/><circle r="91"/><circle r="99"/><circle r="130"/><circle r="148"/><circle r="166"/><circle r="184"/><circle r="202"/><circle r="220"/><circle r="236"/></g>
+<circle r="74" fill="#223f4c"/><circle r="45" fill="#102535" stroke="#e9e9d8" stroke-width="7"/>
+<text y="-120" text-anchor="middle" fill="#102535" font-weight="bold" font-size="35">MIXED MODE</text>
+<text y="154" text-anchor="middle" fill="#102535" font-size="29">75 frames/s</text>
+</g>
+<g transform="translate(644 182)">
+<text y="17" font-size="29">01   DATA</text><text x="563" y="17" font-size="29" text-anchor="end">02   AUDIO</text>
+<rect y="55" width="238" height="81" fill="#edaf62"/><rect x="246" y="55" width="317" height="81" fill="#73e0c3"/>
+<g fill="#102535" font-size="32" font-weight="bold" text-anchor="middle"><text x="119" y="107">6 s</text><text x="405" y="107">8 s</text></g>
+<text y="225" font-size="27" fill="#aec5ce">TRACK 02   /   FRAME</text>
+<g font-size="39" font-weight="bold"><text y="295">Ⅱ   PAUSE</text><text y="362">Ⅱ   +400 ms</text><text y="429" fill="#73e0c3">▶   RESUME</text>
+<g text-anchor="end"><text x="562" y="295">084</text><text x="562" y="362">084</text><text x="562" y="429" fill="#73e0c3">154</text></g></g>
+</g>
+<text x="64" y="751" font-size="32" fill="#73e0c3">1.Workbench:&gt; Examples/cd-player 2</text>
+</g>
+</svg>
