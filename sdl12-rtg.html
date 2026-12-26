@@ -2,18 +2,18 @@
 layout: default
 title: SDL12-RTG
 permalink: /sdl12-rtg/
-description: "Porting games to classic Amigas with RTG graphics. My notes on DruidFire and SDL 1.2 for 68k."
+description: "SDL 1.2.15 for classic Amigas with AGA or RTG graphics. Downloads with and without an FPU, gamepad support and development notes."
 ---
 <div class="folio shell">
   <header class="folio-intro">
     <div><p class="folio-label">Classic Amiga · 68k</p><h1>SDL12-RTG</h1>
       <p class="folio-lead">I’m working on SDL 1.2 for AmigaOS 3.x so I can bring more games to the classic Amiga. I use DruidFire to measure what happens between drawing a frame and seeing it on screen.</p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/tree/rtg-dev">SDL12-RTG source</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">DruidFire</a>
-      <p>SDL 1.2.15 r12 for AmigaOS 3.x, 68020 or later with FPU and RTG graphics.</p>
-      <p><strong>My next project is SDL 2.0 for the Amiga!</strong></p>
-      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-r12">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-shared-r12">Shared library and SDK</a>
+      <p>SDL 1.2.15 r13 for AmigaOS 3.1 or later, 68020+, AGA or RTG. Both downloads include a Soft build for machines without an FPU.</p>
+      <p><a class="folio-link" href="{{ '/devlog/sdl12-rtg-r13/' | relative_url }}">How I tested the AGA converter</a></p>
+      <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-r13">Static library and headers</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/SDL12-RTG/releases/tag/1.2.15-shared-r13">Shared library and SDK</a>
     </div>
-    <figure class="study"><img src="{{ '/assets/images/sdl12/r12-disc.svg' | relative_url }}" width="1280" height="800" alt="Two tracks on a mixed CD with the audio paused at frame 84."><figcaption>SDL12-RTG r12 skips the data track and plays the music on track two.</figcaption></figure>
+    <figure class="study"><img src="{{ '/assets/images/sdl12/r13-aga.svg' | relative_url }}" width="1280" height="800" alt="Presenting one 320 by 200 frame took 69.27 ms before the change and 19.06 ms with Kalms."><figcaption>Median time to present one frame to AGA in WinUAE with the 68030/50 profile.</figcaption></figure>
   </header>
   <section class="folio-section"><h2>Development notes</h2>
     <ul class="note-index">{% for post in site.posts reversed %}{% if post.url contains '/devlog/sdl12-rtg-' %}

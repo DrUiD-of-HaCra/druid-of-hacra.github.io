@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="name detail">
+<title id="name">Presenting one 320 × 200 AGA frame</title>
+<desc id="detail">Median SDL_Flip time on a WinUAE 68030/50 profile. Before 69.27 ms, with Kalms 19.06 ms.</desc>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#264253" fill="none"/></pattern>
+</defs>
+<rect width="1280" height="800" fill="#102535"/>
+<rect width="1280" height="800" fill="url(#grid)"/>
+<g font-family="monospace" fill="#f3eedf">
+<text x="84" y="95" font-size="26" letter-spacing="3" fill="#8ce1c4">SDL12-RTG  /  R13</text>
+<text x="84" y="184" font-family="sans-serif" font-size="66" font-weight="bold">One frame on AGA</text>
+<text x="86" y="240" font-size="28">320 × 200  ·  8 bitplanes  ·  SDL_Flip</text>
+<path d="M1180 60l-119 0 -41 22 119 0Z" fill="#efad70" stroke="#102535" stroke-width="3"/>
+<path d="M1173 80l-119 0 -41 22 119 0Z" fill="#ee916c" stroke="#102535" stroke-width="3"/>
+<path d="M1166 100l-119 0 -41 22 119 0Z" fill="#cb7668" stroke="#102535" stroke-width="3"/>
+<path d="M1159 120l-119 0 -41 22 119 0Z" fill="#956c73" stroke="#102535" stroke-width="3"/>
+<path d="M1152 140l-119 0 -41 22 119 0Z" fill="#577d8c" stroke="#102535" stroke-width="3"/>
+<path d="M1145 160l-119 0 -41 22 119 0Z" fill="#508d94" stroke="#102535" stroke-width="3"/>
+<path d="M1138 180l-119 0 -41 22 119 0Z" fill="#67b8a5" stroke="#102535" stroke-width="3"/>
+<path d="M1131 200l-119 0 -41 22 119 0Z" fill="#8ce1c4" stroke="#102535" stroke-width="3"/>
+<g stroke="#537180" stroke-width="1">
+<path d="M282 300V610"/>
+<path d="M502 300V610"/>
+<path d="M722 300V610"/>
+<path d="M942 300V610"/>
+<path d="M1162 300V610"/>
+</g>
+<g font-size="32">
+<text x="82" y="399">Before</text>
+<rect x="282" y="343" width="761.97" height="82" fill="#efad70"/>
+<text x="1022" y="395" text-anchor="end" fill="#102535" font-weight="bold">69.27 ms</text>
+<text x="82" y="535">Kalms</text>
+<rect x="282" y="479" width="209.66" height="82" fill="#8ce1c4"/>
+<text x="470" y="532" text-anchor="end" fill="#102535" font-weight="bold">19.06 ms</text>
+</g>
+<g font-size="24" fill="#b9cfd9" text-anchor="middle">
+<text x="282" y="646">0</text>
+<text x="502" y="646">20</text>
+<text x="722" y="646">40</text>
+<text x="942" y="646">60</text>
+<text x="1162" y="646">80 ms</text>
+</g>
+<path d="M84 693H1196" stroke="#537180"/>
+<text x="84" y="747" fill="#b9cfd9" font-size="25">WinUAE 6.0.2   /   68030 at 50 MHz   /   Fast RAM   /   JIT off</text>
+</g>
+</svg>
