@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-labelledby="heading desc">
+  <title id="heading">One frame, two memory layouts</title>
+  <desc id="desc">The same 320 by 256 image uses 81,920 bytes as one byte per pixel or eight planes of 10,240 bytes each, excluding padding.</desc>
+  <rect width="1280" height="800" fill="#192d30"/>
+  <g font-family="monospace" text-anchor="middle" fill="#f4efdf">
+    <text x="640" y="106" font-size="54" font-weight="bold">320 × 256 × 8</text>
+    <path d="M92 150H1188 M640 205V635" stroke="#486165" stroke-width="2"/>
+    <text x="353" y="230" font-size="38" fill="#97d7a4">SDL surface</text>
+    <text x="927" y="230" font-size="38" fill="#89bdf3">AGA bitmap</text>
+    <rect x="164" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="202" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="240" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="278" y="276" width="34" height="34" fill="#97d7a4"/>
+    <rect x="316" y="276" width="34" height="34" fill="#97d7a4"/>
+    <rect x="354" y="276" width="34" height="34" fill="#97d7a4"/>
+    <rect x="392" y="276" width="34" height="34" fill="#97d7a4"/>
+    <rect x="430" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="468" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="506" y="276" width="34" height="34" fill="#2b4947"/>
+    <rect x="164" y="314" width="34" height="34" fill="#2b4947"/>
+    <rect x="202" y="314" width="34" height="34" fill="#2b4947"/>
+    <rect x="240" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="278" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="316" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="354" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="392" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="430" y="314" width="34" height="34" fill="#97d7a4"/>
+    <rect x="468" y="314" width="34" height="34" fill="#2b4947"/>
+    <rect x="506" y="314" width="34" height="34" fill="#2b4947"/>
+    <rect x="164" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="202" y="352" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="352" width="34" height="34" fill="#97d7a4"/>
+    <rect x="278" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="316" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="354" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="392" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="430" y="352" width="34" height="34" fill="#97d7a4"/>
+    <rect x="468" y="352" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="352" width="34" height="34" fill="#2b4947"/>
+    <rect x="164" y="390" width="34" height="34" fill="#97d7a4"/>
+    <rect x="202" y="390" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="278" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="316" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="354" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="392" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="430" y="390" width="34" height="34" fill="#2b4947"/>
+    <rect x="468" y="390" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="390" width="34" height="34" fill="#97d7a4"/>
+    <rect x="164" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="202" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="278" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="316" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="354" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="392" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="430" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="468" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="428" width="34" height="34" fill="#97d7a4"/>
+    <rect x="164" y="466" width="34" height="34" fill="#97d7a4"/>
+    <rect x="202" y="466" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="278" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="316" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="354" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="392" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="430" y="466" width="34" height="34" fill="#2b4947"/>
+    <rect x="468" y="466" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="466" width="34" height="34" fill="#97d7a4"/>
+    <rect x="164" y="504" width="34" height="34" fill="#97d7a4"/>
+    <rect x="202" y="504" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="278" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="316" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="354" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="392" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="430" y="504" width="34" height="34" fill="#2b4947"/>
+    <rect x="468" y="504" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="504" width="34" height="34" fill="#97d7a4"/>
+    <rect x="164" y="542" width="34" height="34" fill="#97d7a4"/>
+    <rect x="202" y="542" width="34" height="34" fill="#97d7a4"/>
+    <rect x="240" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="278" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="316" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="354" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="392" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="430" y="542" width="34" height="34" fill="#2b4947"/>
+    <rect x="468" y="542" width="34" height="34" fill="#97d7a4"/>
+    <rect x="506" y="542" width="34" height="34" fill="#97d7a4"/>
+    <path d="M867 272h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M852 295h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M837 318h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M822 341h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M807 364h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M792 387h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M777 410h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <path d="M762 433h250l-72 137h-250z" fill="#284c66" stroke="#89bdf3" stroke-width="4"/>
+    <text x="353" y="645" font-size="32">1 byte per pixel</text>
+    <text x="927" y="645" font-size="32">1 bit per pixel per plane</text>
+    <text x="353" y="716" font-size="38" fill="#97d7a4">81,920 bytes</text>
+    <text x="927" y="716" font-size="38" fill="#89bdf3">8 × 10,240 bytes</text>
+  </g>
+</svg>

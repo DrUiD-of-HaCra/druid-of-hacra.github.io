@@ -2,23 +2,23 @@
 layout: default
 title: DruidFire
 permalink: /druidfire/
-description: "Compare classic Amigas with 52 standard benchmarks and eight optional OpenGL tests, including a flight through a canyon."
-image: /assets/images/druidfire/canyon-120.png
+description: "Compare classic Amigas on AGA or RTG with 52 standard benchmarks and eight optional OpenGL tests."
+image: /assets/images/druidfire/aga-frame.svg
 ---
 <div class="folio shell">
   <header class="folio-intro">
     <div>
       <p class="folio-label">Classic Amiga · 68k</p>
       <h1>DruidFire</h1>
-      <p class="folio-lead">DruidFire 1.2.0 adds eight optional OpenGL tests to the 52 standard benchmarks. Fly through a canyon, compare two ways to draw a torus or measure how long a frame takes to reach the screen.</p>
-      <p><a class="folio-link" href="{{ '/devlog/druidfire-1-2-0/' | relative_url }}">Why the sky was one frame late</a></p>
+      <p class="folio-lead">DruidFire 1.3.0 runs on AGA and RTG. Pick a display in Benchmarks and see how much time each frame spends on drawing and presentation. The suite includes 52 standard tests and eight optional OpenGL tests.</p>
+      <p><a class="folio-link" href="{{ '/devlog/druidfire-1-3-0/' | relative_url }}">Which screen did I just measure?</a></p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k/releases/latest/download/druidfire.lha">Download DruidFire for Amiga</a> · <a class="folio-link" href="https://druidscave.alwaysdata.net/">Browse and compare results</a>
-      <p>AmigaOS 3.x and a 68020 or later with an FPU. The Workbench application and OpenGL tests need RTG. Both programs include <a class="folio-link" href="{{ '/devlog/sdl12-rtg-r12/' | relative_url }}">SDL12-RTG r12</a>. Install MiniGL and a compatible 3D driver separately for the OpenGL group.</p>
+      <p>AmigaOS 3.x and a 68020 or later with an FPU. The GUI needs RTG or AGA with AmigaOS 3.1 or later. Both programs include <a class="folio-link" href="{{ '/devlog/sdl12-rtg-r13/' | relative_url }}">SDL12-RTG r13</a>. The OpenGL group requires RTG, MiniGL and a compatible 3D driver.</p>
       <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/DruidFire68k">Source and build instructions</a> · <a class="folio-link" href="https://aminet.net/package/util/moni/druidfire">Aminet</a>
     </div>
     <figure class="study">
-      <img src="{{ '/assets/images/druidfire/canyon-120.png' | relative_url }}" width="320" height="256" alt="The camera follows the river in GL canyon flight.">
-      <figcaption>Test 62 in WinUAE with QuarkTex NG at 320 × 256.</figcaption>
+      <img src="{{ '/assets/images/druidfire/aga-frame.svg' | relative_url }}" width="1280" height="800" alt="One 320 × 256 frame stored as chunky pixels and eight AGA bitplanes.">
+      <figcaption>The same 81,920 bytes of pixel data in two different layouts.</figcaption>
     </figure>
   </header>
   <section class="folio-section">
