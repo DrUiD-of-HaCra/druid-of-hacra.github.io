@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Time per game loop in Snake</title>
+<desc id="desc">The first two-page build took 39.79 milliseconds. The r14 build took 19.79 milliseconds at 320 by 200 in WinUAE.</desc>
+<rect width="1280" height="800" fill="#102638"/>
+<g font-family="Arial,sans-serif" fill="#faf7ec">
+<g font-size="24" font-weight="bold" letter-spacing="3" fill="#82e2c6">
+<text x="80" y="84">SDL12-RTG  /  R14</text><text x="1200" y="84" text-anchor="end">AGA  ·  PAL</text></g>
+<path d="M80 118H1200M80 668H1200" stroke="#547282"/>
+<text x="76" y="216" font-size="75" font-weight="bold">One loop of Snake</text>
+<text x="80" y="273" font-size="32" fill="#bbcfda">320 × 200 pixels   /   8 bitplanes   /   2 pages</text>
+<g stroke="#547282" stroke-dasharray="4 7"><path d="M80 360V610M320 360V610M560 360V610M800 360V610M1040 360V610"/></g>
+<g font-size="25" fill="#bbcfda" text-anchor="middle"><text x="80" y="640">0</text><text x="320" y="640">10</text><text x="560" y="640">20</text><text x="800" y="640">30</text><text x="1040" y="640">40 ms</text></g>
+<rect x="80" y="370" width="955" height="84" fill="#fcb875"/>
+<rect x="80" y="496" width="475" height="84" fill="#82e2c6"/>
+<g fill="#102638" font-size="31" font-weight="bold"><text x="106" y="422">Wait inside SDL_Flip</text><text x="106" y="548">r14 · Draw while waiting</text></g>
+<g font-size="38" font-weight="bold"><text x="1058" y="425">39.79</text><text x="578" y="551">19.79</text></g>
+<text x="80" y="731" font-size="26">WinUAE 6.0.2   /   68060 + FPU   /   JIT off   /   48 loops per run</text>
+</g></svg>
