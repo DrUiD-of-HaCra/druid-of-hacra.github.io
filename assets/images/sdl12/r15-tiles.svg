@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Twenty AGA tiles, one strip</title>
+<desc id="desc">The same 320 by 64 pixels took 22.78 milliseconds per batch in r14 and 6.21 milliseconds in r15 on an emulated 68040 at 50 MHz.</desc>
+<rect width="1280" height="800" fill="#102638"/>
+<defs><pattern id="tiles" width="56" height="67" patternUnits="userSpaceOnUse" x="80"><rect width="51" height="67" fill="#fcb875"/></pattern></defs>
+<g font-family="Arial,sans-serif" fill="#faf7ec">
+<g font-size="24" font-weight="bold" letter-spacing="3" fill="#82e2c6">
+<text x="80" y="78">SDL12-RTG  /  R15</text><text x="1200" y="78" text-anchor="end">PAL AGA   /   8 BITPLANES</text></g>
+<path d="M80 110H1200M80 693H1200" stroke="#547282"/>
+<text x="76" y="207" font-size="78" font-weight="bold">Twenty tiles, one strip</text>
+<text x="80" y="261" font-size="31" fill="#bbcfda">320 × 64 pixels   /   average time per update</text>
+<g font-size="30" font-weight="bold">
+<text x="80" y="344" fill="#fcb875">r14</text><text x="163" y="344">20 individual rectangles</text>
+<text x="80" y="536" fill="#82e2c6">r15</text><text x="163" y="536">1 continuous strip</text>
+</g>
+<rect x="80" y="369" width="1120" height="67" fill="url(#tiles)"/>
+<rect x="80" y="561" width="1115" height="67" fill="#82e2c6"/>
+<g font-size="48" font-weight="bold" text-anchor="end"><text x="1197" y="344">22.78 ms</text><text x="1197" y="536">6.21 ms</text></g>
+<text x="80" y="754" font-size="27" fill="#bbcfda">WinUAE   /   68040 at 50 MHz   /   JIT off   /   020 SoftFloat build</text>
+</g></svg>
