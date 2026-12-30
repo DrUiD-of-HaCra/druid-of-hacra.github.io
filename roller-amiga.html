@@ -3,20 +3,20 @@ layout: default
 title: ROLLER for Amiga
 permalink: /roller-amiga/
 description: "Getting Fatal Racing running on a classic Amiga with AGA, RTG and optional MiniGL. Download the track 5 demo by DrUiD / HaCra."
-image: /assets/images/roller/rc15-rtg.png
+image: /assets/images/roller/rc16-800.png
 ---
 <div class="folio shell">
   <header class="folio-intro">
     <div>
-      <p class="folio-label">Classic Amiga · 68k · Demo RC15</p>
+      <p class="folio-label">Classic Amiga · 68k · Demo RC16</p>
       <h1>ROLLER for Amiga</h1>
       <p class="folio-lead">I wanted to know how much of <i>Fatal Racing</i> I could fit into a frame on a classic Amiga. I started with one track. Then I put sixteen cars on it.</p>
-      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc15">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-rc15/' | relative_url }}">Where did those 40 milliseconds go?</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
-      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.1 or later. RC15 runs on native AGA or RTG and supports experimental OpenGL through MiniGL. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
+      <p><a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/tag/demo-rc16">Download the track 5 demo</a> · <a class="folio-link" href="{{ '/devlog/roller-amiga-rc16/' | relative_url }}">How much does an empty dashboard cost?</a> · <a class="folio-link" href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k">Amiga project on GitHub</a></p>
+      <p>I’m adapting <a class="folio-link" href="https://github.com/FatalDecomp/ROLLER">ROLLER</a> for AmigaOS 3.1 or later. RC16 runs on native AGA or RTG and supports experimental OpenGL through MiniGL. <a class="folio-link" href="{{ '/sdl12-rtg/' | relative_url }}">SDL12-RTG</a> handles the display, controls and sound.</p>
     </div>
     <figure class="study">
-      <img src="{{ '/assets/images/roller/rc15-rtg.png' | relative_url }}" width="1600" height="1200" alt="RC15 in the five-car race on track 5 with RTG beside FPS.">
-      <figcaption><em>Track 5</em><span>RC15 Demo · RTG · 320 × 200 · accelerated WinUAE test</span></figcaption>
+      <img src="{{ '/assets/images/roller/rc16-800.png' | relative_url }}" width="800" height="600" alt="Demo RC16 on track 5 with the 800 × 600 RTG software display.">
+      <figcaption><em>Track 5</em><span>RC16 Demo · RTG · 800 × 600 · diagnostic capture in WinUAE</span></figcaption>
     </figure>
   </header>
   <section class="folio-section">
@@ -24,12 +24,12 @@ image: /assets/images/roller/rc15-rtg.png
     <div class="prose">
       <p>Race on track 5 with 2, 5, 8 or 16 cars. You’ll need AmigaOS 3.1 or later, an FPU, AGA or RTG and AHI unit 0 for stereo sound.</p>
       <ol>
-        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc15/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc15/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
+        <li>Extract <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc16/ROLLER-Demo.zip">ROLLER-Demo.zip</a> or <a href="https://github.com/DrUiD-of-HaCra/Roller-FatalRacing-Whiplash-68k/releases/download/demo-rc16/ROLLER-Demo.lha">ROLLER-Demo.lha</a> on a PC with Python 3.10 or later. Both archives include the Amiga executable, importer and source.</li>
         <li>From the <code>ROLLER-Demo</code> folder, run <code>python build/demo/install.py --download --out FatalDemo</code>. This fetches and verifies the US <i>Whiplash</i> demo separately. If you have the original ZIP, replace <code>--download</code> with <code>--source whipdemo.zip</code>.</li>
         <li>Copy the new <code>FatalDemo</code> folder to a writable Amiga volume. Back up any older library, quit SDL programs and install the included <code>Libs/SDL12RTG.library</code> version 1.15 in <code>LIBS:</code>. Reboot to clear older resident versions.</li>
         <li>Choose ROLLER Auto for the menu or ROLLER AGA to start a five-car race on the chipset. Alternatively, in AmigaShell enter <code>FatalDemo</code> and run <code>Execute Start</code>. Press Space on the main menu to race. Drive with the arrow keys and press Esc to pause. G opens Graphical Detail and S opens Amiga Settings.</li>
       </ol>
-      <p>Upgrading to RC15? Import into a new directory to generate the menu graphics, results screens and mipmaps. Keep the .info files. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
+      <p>Upgrading to RC16? Import into a new directory to generate the menu graphics, results screens and mipmaps. Keep the .info files. <a class="folio-link" href="{{ '/devlog/roller-amiga-guard12/' | relative_url }}">See how Guard12 draws distant cars</a>. Press Z to toggle depth testing and Shift+Z for hybrid rendering. <a class="folio-link" href="{{ '/devlog/roller-amiga-z-buffer/' | relative_url }}#compare-depth">Compare the left wall in frame 72</a>.</p>
     </div>
   </section>
   <section class="folio-section">
@@ -51,6 +51,7 @@ image: /assets/images/roller/rc15-rtg.png
     <h2>Testing the port</h2>
     <div class="prose">
       <p>I used a local build with my retail PC data for the screenshots marked Full. It lets me test 24 tracks and three cups. The public release is the single-track demo.</p>
+      <p>In RC16 the software renderer can copy the scene directly under empty areas of the dashboard. On the 800 × 600 grid, this step and the revised scaling brought the total frame time from 440.04 to 201.54 ms in a WinUAE test with 16 cars. <a href="{{ '/devlog/roller-amiga-rc16/' | relative_url }}">See the measurements and image checks</a>.</p>
       <p>In RC15 I timed 90 frames on the five-car grid in a local Full build. With matching settings at 320 × 200, I measured <strong>5.18 fps on AGA and 6.68 fps on RTG</strong> in WinUAE on the 68060/100 profile. <a href="{{ '/devlog/roller-amiga-rc15/' | relative_url }}">See where the frame time went</a>.</p>
       <p>In a separate RC14 test the 16-car start averaged 17.74 fps on a WinUAE 68060/100 profile with AGA, FULL 2X4, the compact panel and sound. That setting renders the race at 160 × 50 and displays it at 320 × 200. The game is built for 68060/FPU. I also tested 030/68882 and 040 profiles in WinUAE.</p>
       <p>I’m aiming for a playable <strong>10–15 fps on a 100 MHz 68060</strong> and <strong>25–30 fps on a Vampire V4</strong>. I still need to try both machines and see how the car feels to drive when the grid is full.</p>
