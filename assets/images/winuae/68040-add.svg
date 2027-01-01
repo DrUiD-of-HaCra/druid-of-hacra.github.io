@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="754" viewBox="0 0 1280 754" role="img" aria-labelledby="title description">
+  <title id="title">WinUAE 68040 cached ADD loop</title>
+  <desc id="description">Doubling the clock from 25 to 50 MHz reduced the guest time from 19.18 to 19.16 milliseconds on the baseline and from 10.83 to 5.42 milliseconds with the clock fix.</desc>
+  <rect width="1280" height="754" fill="#101d15"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#edf6ee">
+    <text x="64" y="78" fill="#84f85a" font-size="29" font-weight="700" letter-spacing="4">WINUAE  /  68040</text>
+    <text x="64" y="153" font-size="60" font-family="Georgia, serif">One loop, two clock speeds</text>
+    <path d="M252 200V642 M452 200V642 M652 200V642 M852 200V642 M1052 200V642" stroke="#385040" stroke-width="2"/>
+    <g font-size="32" fill="#bdcebf">
+      <text x="65" y="236">Baseline</text>
+      <text x="65" y="468">Clock fix</text>
+    </g>
+    <text x="222" y="311" text-anchor="end" font-size="36">25 MHz</text>
+    <rect x="252" y="267" width="767.2" height="60" fill="#88d8fa"/>
+    <text x="1041" y="310" font-size="37" font-weight="700">19.18 ms</text>
+    <text x="222" y="392" text-anchor="end" font-size="36">50 MHz</text>
+    <rect x="252" y="348" width="766.4" height="60" fill="#88d8fa"/>
+    <text x="1040" y="391" font-size="37" font-weight="700">19.16 ms</text>
+    <text x="222" y="543" text-anchor="end" font-size="36">25 MHz</text>
+    <rect x="252" y="499" width="433.2" height="60" fill="#72f94b"/>
+    <text x="707" y="542" font-size="37" font-weight="700">10.83 ms</text>
+    <text x="222" y="624" text-anchor="end" font-size="36">50 MHz</text>
+    <rect x="252" y="580" width="216.8" height="60" fill="#72f94b"/>
+    <text x="491" y="623" font-size="37" font-weight="700">5.42 ms</text>
+    <g font-size="27" text-anchor="middle" fill="#bdcebf">
+      <text x="252" y="698">0</text>
+      <text x="452" y="698">5</text>
+      <text x="652" y="698">10</text>
+      <text x="852" y="698">15</text>
+      <text x="1052" y="698">20 ms</text>
+    </g>
+  </g>
+</svg>
