@@ -8,6 +8,8 @@ description: "Thirty years making games, twenty in professional game development
 <header><p class="folio-label">About me</p><h1>DrUiD <i>/</i> HaCra</h1>
 <p class="folio-lead">I’ve been making games for thirty years. For twenty of those years, game development has been my profession.</p></header>
 
+<section class="bio-section"><h2>My first Amiga</h2><p>The Amiga has been part of my life since 1993, when I got my A600. A year later, I wrote my first program in AMOS. Two years later, I wrote my first game. That’s how it all started.</p></section>
+
 <section class="bio-section"><h2>Selected credits</h2><div><p>I’ve contributed to both AAA productions and premium indie games. Here are some of the titles I’ve worked on.</p>
 <ul class="credit-list"><li>Two Worlds <small>(series)</small></li><li>The Witcher 3</li><li>Cyberpunk 2077</li><li>Blair Witch</li><li>The Invincible</li><li>Into The Fire</li></ul></div></section>
 
